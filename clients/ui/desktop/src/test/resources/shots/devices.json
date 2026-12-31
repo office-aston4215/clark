@@ -1,0 +1,17 @@
+{"devices": [
+    {"id": "d1", "name": "Main PC", "platform": "windows", "connected": true, "state": ["screen_on"], "owner_until": null, "fcm": false, "control": true, "battery": null, "network": "ethernet", "place": null, "paired_at": "2026-12-02T09:00:00Z", "seen_at": null, "capabilities": ["voice", "control"], "front": "excel.exe", "input_at": "2026-12-20T04:43:00Z", "screen": "on", "session": {"id": "s1", "agent": "Research", "goal": "Export the Q1 vendor sheet", "started_at": "2026-12-20T05:01:00Z"}, "last": {"goal": "Rename 32 scanned receipts", "outcome": "done", "ended_at": "2026-12-20T00:56:00Z"}, "agents": ["Clark", "Files", "Research"]},
+    {"id": "d2", "name": "Galaxy S26 Ultra", "platform": "android", "connected": true, "state": ["locked", "at_home"], "owner_until": null, "fcm": true, "control": true, "battery": 82, "network": "wifi", "place": "Home", "paired_at": "2026-12-12T09:00:00Z", "seen_at": "2026-12-20T05:04:00Z", "capabilities": ["voice", "control", "location"], "front": null, "input_at": null, "screen": "locked", "session": null, "last": {"goal": "Book a table for four on Friday", "outcome": "done", "ended_at": "2026-12-20T03:34:00Z"}, "agents": ["Clark", "Mail"]},
+    {"id": "d3", "name": "ThinkPad", "platform": "windows", "connected": false, "state": [], "owner_until": null, "fcm": false, "control": true, "battery": 64, "network": null, "place": null, "paired_at": "2026-12-05T09:00:00Z", "seen_at": "2026-12-20T03:58:00Z", "capabilities": ["control"], "front": null, "input_at": null, "screen": null, "session": null, "last": {"goal": "Look up the VPN log", "outcome": "taken_back", "ended_at": "2026-12-20T00:20:00Z"}, "agents": ["Files", "Research"]}],
+ "home": {"lat": 37.3912, "lon": 127.1104, "radius_m": 80},
+ "places": [
+    {"name": "Pangyo office", "lat": 37.4012, "lon": 127.1086, "radius_m": 150, "speak": true},
+    {"name": "Gym", "lat": 37.38, "lon": 127.12, "radius_m": 50, "speak": false}],
+ "recipes": [
+    {"platform": "android", "name": "book a table", "app": "Catchtable", "used_at": "2026-12-20T03:31:00Z", "steps": 9, "used": 4},
+    {"platform": "windows", "name": "export as CSV", "app": "Excel", "used_at": "2026-12-18T02:00:00Z", "steps": 6, "used": 1},
+    {"platform": "android", "name": "track a parcel", "app": "Coupang", "used_at": null, "steps": 5, "used": 0}],
+ "apps": ["Catchtable", "Coupang", "GlobalProtect", "excel.exe"],
+ "credentials": [
+    {"name": "catchtable", "parts": ["user", "password"], "apps": ["Catchtable"], "sites": [], "agents": ["Clark"]},
+    {"name": "coupang", "parts": ["user", "password"], "apps": ["Coupang"], "sites": ["coupang.com"], "agents": ["Clark"]},
+    {"name": "company-vpn", "parts": ["user", "password", "totp"], "apps": ["GlobalProtect"], "sites": [], "agents": ["Research"]}]}

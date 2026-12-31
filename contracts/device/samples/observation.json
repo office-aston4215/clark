@@ -1,0 +1,51 @@
+{
+  "app": "notepad.exe",
+  "host": null,
+  "nodes": [
+    {
+      "i": 0,
+      "parent": null,
+      "role": "window",
+      "name": "Untitled",
+      "value": null,
+      "states": [
+        "focused"
+      ],
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "rid": null,
+      "actions": [],
+      "monitor": 0
+    },
+    {
+      "i": 1,
+      "parent": 0,
+      "role": "edit",
+      "name": "Password",
+      "value": null,
+      "states": [
+        "password"
+      ],
+      "rect": [
+        10,
+        40,
+        300,
+        70
+      ],
+      "rid": "pw",
+      "actions": [
+        "set_text"
+      ],
+      "monitor": null
+    }
+  ],
+  "screenshot": true,
+  "width": 1920,
+  "height": 1080,
+  "type": "observation",
+  "seq": 1
+}

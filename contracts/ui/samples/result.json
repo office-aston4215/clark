@@ -1,0 +1,8 @@
+{
+  "type": "result",
+  "request": "00000000-0000-4000-8000-000000000001",
+  "ok": false,
+  "data": null,
+  "code": "invalid",
+  "message": "unknown op nope"
+}

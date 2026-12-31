@@ -1,0 +1,11 @@
+{
+  "seq": 5,
+  "type": "phone_notification",
+  "key": "0|com.example.app|1|null|10001",
+  "package": "com.example.app",
+  "app": "Example",
+  "title": "A title",
+  "text": "A text",
+  "posted_at": "2026-12-09T08:30:00.123456Z",
+  "can_reply": true
+}

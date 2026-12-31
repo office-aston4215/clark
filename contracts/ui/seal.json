@@ -1,0 +1,8 @@
+{
+  "recipient_private": "AQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyA=",
+  "recipient_public": "B6N8vBQgk8i3VdwbEOhstCY3StFqqFPtC9/AsrhtHHw=",
+  "ephemeral_private": "ISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0A=",
+  "nonce": "QUJDREVGR0hJSktM",
+  "text": "not a secret: 키 ✓",
+  "sealed": "WGmv9FBUlzLLqu1eXfmzCm2jHLDldCutWtShp2jxpntBQkNERUZHSElKS0yiSbDd59jHjLwANu6Yk/BApk4Cbcf+4aHaeZP4sUhSQz1W3FlT"
+}

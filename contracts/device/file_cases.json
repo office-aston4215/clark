@@ -1,0 +1,38 @@
+{
+  "page": 100000,
+  "inside": [
+    {"name": "a child", "roots": ["r"], "path": "r/a.txt", "ok": true},
+    {"name": "the root itself", "roots": ["r"], "path": "r", "ok": true},
+    {"name": "dotdot out", "roots": ["r"], "path": "r/../x.txt", "ok": false},
+    {"name": "dotdot back in", "roots": ["r"], "path": "r/a/../b.txt", "ok": true},
+    {"name": "a sibling with the root as prefix", "roots": ["r"], "path": "r2/x", "ok": false},
+    {"name": "case folded", "roots": ["r"], "path": "R/x.txt", "ok": true},
+    {"name": "a second root", "roots": ["r", "s"], "path": "s/y", "ok": true}
+  ],
+  "delete": [
+    {"name": "a file", "roots": ["r"], "path": "r/a.txt", "ok": true},
+    {"name": "an allowed root", "roots": ["r"], "path": "r", "ok": false},
+    {"name": "a folder holding a root", "roots": ["o", "o/i/j"], "path": "o/i", "ok": false},
+    {"name": "a sibling of a root", "roots": ["o", "o/i"], "path": "o/k", "ok": true}
+  ],
+  "glob": [
+    {"glob": "*.txt", "name": "a.txt", "match": true},
+    {"glob": "*.txt", "name": "A.TXT", "match": true},
+    {"glob": "*.txt", "name": "a.txt.bak", "match": false},
+    {"glob": "report-??.md", "name": "report-01.md", "match": true},
+    {"glob": "report-??.md", "name": "report-1.md", "match": false},
+    {"glob": "[ab]*", "name": "b1", "match": true},
+    {"glob": "[!ab]*", "name": "b1", "match": false},
+    {"glob": "(x)+.txt", "name": "(x)+.txt", "match": true},
+    {"glob": "[z-a]", "name": "a", "match": false},
+    {"glob": "[!z-a]", "name": "a", "match": true},
+    {"glob": "[z-ab]", "name": "b", "match": true},
+    {"glob": "[z-ab]", "name": "a", "match": false},
+    {"glob": "[b-a!]", "name": "x", "match": true},
+    {"glob": "[b-a!c]", "name": "x", "match": true},
+    {"glob": "[b-a!c]", "name": "c", "match": false},
+    {"glob": "[b-a!-c]", "name": "-", "match": false},
+    {"glob": "[b-a!-c]", "name": "x", "match": true},
+    {"glob": "*a*a*a*a*a*a*a*a*a*a*a*a*b", "name": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "match": false}
+  ]
+}

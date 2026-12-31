@@ -1,0 +1,16 @@
+{
+  "type": "hello",
+  "token": "<access token>",
+  "device_id": "00000000-0000-4000-8000-000000000001",
+  "name": "Pixel",
+  "platform": "android",
+  "protocol": "1.0.0",
+  "hardware_id": "<hardware id>",
+  "capabilities": [
+    "voice",
+    "control",
+    "notifications",
+    "location"
+  ],
+  "queue": "00000000-0000-4000-8000-000000000001"
+}

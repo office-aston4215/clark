@@ -1,0 +1,13 @@
+{"items": [
+  {"kind": "message", "id": "v6", "at": "2026-12-20T04:00:12Z", "from": "core", "label": "conversation", "read": true, "body": "네, **15시** 전에 자료를 보내 두겠습니다.", "spoken": true},
+  {"kind": "message", "id": "v5", "at": "2026-12-20T04:00:05Z", "from": "owner", "label": "conversation", "body": "리뷰 자료 미리 보내줘", "spoken": true},
+  {"kind": "message", "id": "v3", "at": "2026-12-20T03:50:00Z", "from": "owner", "label": "conversation", "body": "회신 초안 보여줘"},
+  {"kind": "message", "id": "v2", "at": "2026-12-20T03:49:00Z", "from": "core", "label": "conversation", "spoken": true, "read": true, "body": "계약서 회신 기한과 디자인 리뷰 자료 두 건을 통화로 전했습니다."},
+  {"kind": "message", "id": "v4", "at": "2026-12-20T03:46:00Z", "from": "owner", "label": "conversation", "body": "무슨 일이야?", "spoken": true},
+  {"kind": "call", "id": "call:c2", "at": "2026-12-20T03:45:00Z", "outcome": "answered", "answered_at": "2026-12-20T03:45:08Z", "ended_at": "2026-12-20T03:49:00Z", "device": "Galaxy S26 Ultra"},
+  {"kind": "call", "id": "call:c1", "at": "2026-12-20T03:40:00Z", "outcome": "missed", "rang_until": "2026-12-20T03:40:30Z", "next_at": "2026-12-20T03:45:00Z", "tries": 1},
+  {"kind": "message", "id": "v1", "at": "2026-12-20T00:15:00Z", "from": "core", "label": "conversation", "spoken": true, "read": true, "body": "오늘 일정은 세 개입니다. 15시 디자인 리뷰가 가장 중요합니다."},
+  {"kind": "message", "id": "v0", "at": "2026-12-20T00:14:50Z", "from": "owner", "label": "conversation", "body": "오늘 일정 알려줘", "spoken": true},
+  {"kind": "talk", "id": "talk:t1", "at": "2026-12-20T00:12:00Z", "ended_at": "2026-12-20T00:15:10Z", "device": "Galaxy S26 Ultra", "turns": 6}
+],
+"state": {"core": {"state": "up", "working": false, "answering": false}, "emergency_stop": false, "approvals": [], "call": null, "conversation": {"id": "k1", "device": "Main PC", "since": "2026-12-20T04:00:00Z"}, "devices": []}}

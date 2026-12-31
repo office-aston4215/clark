@@ -1,0 +1,34 @@
+{
+  "type": "talk_start",
+  "conversation_id": "00000000-0000-4000-8000-000000000001",
+  "stt": [
+    {
+      "provider": "azure",
+      "model": null,
+      "voice": null
+    },
+    {
+      "provider": "local",
+      "model": "small",
+      "voice": null
+    },
+    {
+      "provider": "system",
+      "model": null,
+      "voice": null
+    }
+  ],
+  "tts": [
+    {
+      "provider": "elevenlabs",
+      "model": "eleven_flash_v2_5",
+      "voice": "<voice id>"
+    },
+    {
+      "provider": "local",
+      "model": null,
+      "voice": "ko"
+    }
+  ],
+  "call_id": "00000000-0000-4000-8000-000000000001"
+}

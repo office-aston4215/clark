@@ -1,0 +1,4 @@
+# ruff format over the whole tree (D-GW)
+542ce4396ffe55472a0db4ff068e0748c3fdb371
+# ktfmt over every Kotlin file (D-GX)
+9b697b6e1f22b4c390338a5e4ecb48a38febd178

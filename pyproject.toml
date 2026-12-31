@@ -1,0 +1,47 @@
+[project]
+name = "clark-workspace"
+version = "1.0.0"
+description = "Clark personal assistant: the workspace root (installs every member on the Main Computer)"
+requires-python = ">=3.12"
+license = "PolyForm-Noncommercial-1.0.0"
+dependencies = ["clark-core", "clark-shared", "clark-windows"]
+
+[tool.uv.workspace]
+members = ["shared", "core", "clients/windows"]
+
+[tool.uv.sources]
+clark-core = { workspace = true }
+clark-shared = { workspace = true }
+clark-windows = { workspace = true }
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["*.md"]  # documents, not part of the package
+src = ["shared/src", "core/src", "clients/windows/src"]
+
+[tool.ruff.lint]
+extend-select = ["C4", "RET502", "RET503", "SIM", "W505"]
+ignore = [
+    "SIM112",  # Windows' own spelling of its variables (SystemRoot)
+    "SIM300",  # `CONSTANT <= held` is a subset test, and a test may name the constant it checks first
+]
+
+[tool.ruff.lint.pycodestyle]
+max-doc-length = 120  # the formatter wraps code; this holds comments and docstrings to the same width
+
+[tool.ruff.lint.isort]
+known-first-party = ["clark"]
+known-third-party = ["supabase"]  # not the repo's supabase/ folder
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pyright[nodejs]>=1.1.400",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pyright]
+include = ["shared/src", "core/src", "clients/windows/src"]
+typeCheckingMode = "standard"
+reportMatchNotExhaustive = "error"

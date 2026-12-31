@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Clark as the default digital assistant (ClarkVoiceService); attributes as in the SDK's attrs.xml. -->
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sessionService="com.aston4215.clark.voice.ClarkSessionService"
+    android:recognitionService="com.aston4215.clark.voice.ClarkRecognitionService"
+    android:supportsAssist="true" />

@@ -1,0 +1,5 @@
+{"items": [
+  {"kind": "message", "id": "d2", "at": "2026-12-20T05:03:00Z", "from": "core", "label": "conversation", "read": true, "body": "## 11월 예산 요약\n\n이번 달 사용액은 **$148.20**으로 한도의 74%입니다. `clark usage`로 확인하고 [자세히](https://example.com) 보세요.\n\n| 항목 | 사용 | 한도 |\n|---|---:|---:|\n| Clark | $96.40 | $120 |\n| Mail | $7.00 | $20 |\n\n- **Mail** agent가 가장 많이 썼습니다\n  1. 첫째\n  2. 둘째\n- 경고는 80%, 95%\n\n> 인용문은 이렇게 보입니다\n\n---\n\n```\nuv run clark usage\n```\n\n평균은 $\\bar{x}$입니다."},
+  {"kind": "message", "id": "d1", "at": "2026-12-20T05:02:30Z", "from": "owner", "label": "conversation", "body": "예산 정리해줘", "spoken": true}
+],
+"state": {"core": {"state": "up", "working": false, "answering": false}, "emergency_stop": false, "approvals": [], "call": null, "conversation": null, "devices": []}}

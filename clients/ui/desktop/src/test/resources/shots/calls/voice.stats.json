@@ -1,0 +1,11 @@
+{
+  "turns": 84,
+  "used": {"stt": {"azure": "2026-12-20T14:02:00+09:00"}, "tts": {"elevenlabs": "2026-12-20T14:02:00+09:00"}},
+  "stages": {
+    "final": {"n": 84, "median": 310, "p90": 520},
+    "core_signalled": {"n": 84, "median": 420, "p90": 700},
+    "first_sentence": {"n": 82, "median": 1180, "p90": 1900},
+    "first_audio_sent": {"n": 82, "median": 1420, "p90": 2300},
+    "first_sound": {"n": 80, "median": 1610, "p90": 2550}
+  }
+}

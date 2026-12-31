@@ -1,0 +1,6 @@
+{
+  "type": "hello",
+  "token": "not a secret",
+  "device_id": "00000000-0000-4000-8000-000000000001",
+  "protocol": "1.0.0"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "say_local",
+  "seq": 2,
+  "message_id": "00000000-0000-4000-8000-000000000001",
+  "text": "It is nine.",
+  "sample_rate": 22050
+}

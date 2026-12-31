@@ -1,0 +1,6 @@
+{
+  "type": "observe",
+  "seq": 1,
+  "screenshot": true,
+  "monitor": "all"
+}

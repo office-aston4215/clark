@@ -1,0 +1,51 @@
+-- Test fixture, included with \ir: pg_temp.memory_put(row) stores a memory given as a row of the memories view
+-- (jsonb; absent columns take the tables' defaults, or uncategorized and normal) in the physical tables, and returns its id. A claim, problem
+-- or retry goes on its open job: 'embed' without an embedding, else 'extract'.
+create function pg_temp.memory_put(j jsonb) returns uuid language plpgsql as $$
+declare
+  m memories := jsonb_populate_record(null::memories, j);
+begin
+  m.id := coalesce(m.id, gen_random_uuid());
+  m.created_at := coalesce(m.created_at, now());
+  insert into memory_content (id, content, embedding, writer, source, created_at, category, sensitivity, source_kind,
+                              source_ref, extraction_method)
+  values (m.id, m.content, m.embedding, m.writer, coalesce(m.source, '{}'), m.created_at,
+          coalesce(m.category, 'uncategorized'), coalesce(m.sensitivity, 'normal'), m.source_kind, m.source_ref,
+          m.extraction_method);
+  if m.document_id is null then
+    insert into memory_facts (id, epistemic_status, occurred_at, valid_from, valid_to, status, superseded_by, derived_from)
+    values (m.id, m.epistemic_status, m.occurred_at, m.valid_from, m.valid_to, coalesce(m.status, 'active'),
+            m.superseded_by, m.derived_from);
+    insert into memory_processing (item_id, stage, finished_at) values (m.id, 'extract', m.extracted_at);
+  else
+    insert into document_chunks (id, document_id, seq, epistemic_status, status, superseded_by, occurred_at, valid_from, valid_to)
+    values (m.id, m.document_id, m.seq, m.epistemic_status, coalesce(m.status, 'active'), m.superseded_by,
+            m.occurred_at, m.valid_from, m.valid_to);
+  end if;
+  insert into memory_processing (item_id, stage, finished_at)
+  values (m.id, 'embed', case when m.embedding is not null then now() end);
+  update memory_processing set claimed_by = m.claimed_by, claimed_at = m.claimed_at, problem = m.extract_problem,
+    retry_tries = coalesce(m.retry_tries, 0), retry_at = m.retry_at
+  where item_id = m.id and stage = case when m.embedding is null then 'embed' else 'extract' end;
+  return m.id;
+end $$;
+
+-- Stores an embedding and finishes the embed job, as an unfenced worker would.
+create function pg_temp.memory_embed(p_id uuid, v extensions.vector) returns void language sql as $$
+  update memory_content set embedding = v where id = p_id;
+  update memory_processing set finished_at = now(), claimed_by = null, claimed_at = null
+  where item_id = p_id and stage = 'embed';
+$$;
+
+-- Applies an extraction through the fenced function: the extract job is (re)opened and claimed first.
+create function pg_temp.memory_extract(p jsonb) returns boolean language sql as $$
+  update memory_processing set finished_at = null, claimed_by = 'fixture', claimed_at = now()
+  where item_id = (p->>'memory')::uuid and stage = 'extract';
+  select memory_apply_extraction(p, 'fixture');
+$$;
+
+-- The open job of a memory, for a test that sets a claim, a problem or a retry directly.
+create function pg_temp.memory_job(p_id uuid) returns memory_processing language sql as $$
+  select p.* from memory_processing p join memory_content c on c.id = p.item_id
+  where p.item_id = p_id and p.stage = case when c.embedding is null then 'embed' else 'extract' end
+$$;

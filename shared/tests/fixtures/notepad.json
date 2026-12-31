@@ -1,0 +1,330 @@
+[
+ {
+  "i": 0,
+  "parent": null,
+  "role": "window",
+  "name": "Untitled - Notepad",
+  "value": null,
+  "states": [
+   "focused"
+  ],
+  "rect": [
+   100,
+   100,
+   1100,
+   700
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 1,
+  "parent": 0,
+  "role": "titlebar",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   100,
+   100,
+   1100,
+   130
+  ],
+  "rid": "TitleBar",
+  "actions": []
+ },
+ {
+  "i": 2,
+  "parent": 1,
+  "role": "menubar",
+  "name": "System",
+  "value": null,
+  "states": [],
+  "rect": [
+   100,
+   100,
+   130,
+   130
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 3,
+  "parent": 2,
+  "role": "menuitem",
+  "name": "System",
+  "value": null,
+  "states": [],
+  "rect": [
+   100,
+   100,
+   130,
+   130
+  ],
+  "rid": null,
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 4,
+  "parent": 1,
+  "role": "button",
+  "name": "Minimize",
+  "value": null,
+  "states": [],
+  "rect": [
+   960,
+   100,
+   1005,
+   130
+  ],
+  "rid": "Minimize",
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 5,
+  "parent": 1,
+  "role": "button",
+  "name": "Maximize",
+  "value": null,
+  "states": [],
+  "rect": [
+   1005,
+   100,
+   1050,
+   130
+  ],
+  "rid": "Maximize",
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 6,
+  "parent": 1,
+  "role": "button",
+  "name": "Close",
+  "value": null,
+  "states": [],
+  "rect": [
+   1050,
+   100,
+   1100,
+   130
+  ],
+  "rid": "Close",
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 7,
+  "parent": 0,
+  "role": "menubar",
+  "name": "Application",
+  "value": null,
+  "states": [],
+  "rect": [
+   100,
+   130,
+   1100,
+   160
+  ],
+  "rid": "MenuBar",
+  "actions": []
+ },
+ {
+  "i": 8,
+  "parent": 7,
+  "role": "menuitem",
+  "name": "File",
+  "value": null,
+  "states": [],
+  "rect": [
+   100,
+   130,
+   140,
+   160
+  ],
+  "rid": null,
+  "actions": [
+   "click",
+   "expand"
+  ]
+ },
+ {
+  "i": 9,
+  "parent": 7,
+  "role": "menuitem",
+  "name": "Edit",
+  "value": null,
+  "states": [],
+  "rect": [
+   140,
+   130,
+   180,
+   160
+  ],
+  "rid": null,
+  "actions": [
+   "click",
+   "expand"
+  ]
+ },
+ {
+  "i": 10,
+  "parent": 7,
+  "role": "menuitem",
+  "name": "View",
+  "value": null,
+  "states": [],
+  "rect": [
+   180,
+   130,
+   230,
+   160
+  ],
+  "rid": null,
+  "actions": [
+   "click",
+   "expand"
+  ]
+ },
+ {
+  "i": 11,
+  "parent": 0,
+  "role": "pane",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   100,
+   160,
+   1100,
+   670
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 12,
+  "parent": 11,
+  "role": "group",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   100,
+   160,
+   1100,
+   670
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 13,
+  "parent": 12,
+  "role": "edit",
+  "name": "Text editor",
+  "value": "Hello from the test\nsecond line",
+  "states": [
+   "focused"
+  ],
+  "rect": [
+   100,
+   160,
+   1100,
+   670
+  ],
+  "rid": "15",
+  "actions": [
+   "set_text",
+   "scroll"
+  ]
+ },
+ {
+  "i": 14,
+  "parent": 0,
+  "role": "statusbar",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   100,
+   670,
+   1100,
+   700
+  ],
+  "rid": "ContentTextStatusBar",
+  "actions": []
+ },
+ {
+  "i": 15,
+  "parent": 14,
+  "role": "text",
+  "name": "Ln 2, Col 12",
+  "value": null,
+  "states": [],
+  "rect": [
+   110,
+   675,
+   250,
+   695
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 16,
+  "parent": 14,
+  "role": "text",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   250,
+   675,
+   260,
+   695
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 17,
+  "parent": 14,
+  "role": "text",
+  "name": "100%",
+  "value": null,
+  "states": [],
+  "rect": [
+   300,
+   675,
+   350,
+   695
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 18,
+  "parent": 14,
+  "role": "text",
+  "name": "UTF-8",
+  "value": null,
+  "states": [],
+  "rect": [
+   500,
+   675,
+   560,
+   695
+  ],
+  "rid": null,
+  "actions": []
+ }
+]

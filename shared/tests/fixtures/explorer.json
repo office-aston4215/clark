@@ -1,0 +1,458 @@
+[
+ {
+  "i": 0,
+  "parent": null,
+  "role": "window",
+  "name": "Documents - File Explorer",
+  "value": null,
+  "states": [
+   "focused"
+  ],
+  "rect": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 1,
+  "parent": 0,
+  "role": "pane",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 2,
+  "parent": 1,
+  "role": "toolbar",
+  "name": "Command bar",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   40,
+   1280,
+   90
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 3,
+  "parent": 2,
+  "role": "splitbutton",
+  "name": "New",
+  "value": null,
+  "states": [],
+  "rect": [
+   10,
+   45,
+   80,
+   85
+  ],
+  "rid": null,
+  "actions": [
+   "click",
+   "expand"
+  ]
+ },
+ {
+  "i": 4,
+  "parent": 2,
+  "role": "button",
+  "name": "Cut",
+  "value": null,
+  "states": [
+   "disabled"
+  ],
+  "rect": [
+   90,
+   45,
+   130,
+   85
+  ],
+  "rid": null,
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 5,
+  "parent": 2,
+  "role": "button",
+  "name": "Copy",
+  "value": null,
+  "states": [
+   "disabled"
+  ],
+  "rect": [
+   130,
+   45,
+   170,
+   85
+  ],
+  "rid": null,
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 6,
+  "parent": 1,
+  "role": "pane",
+  "name": "Address band",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   90,
+   1280,
+   130
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 7,
+  "parent": 6,
+  "role": "button",
+  "name": "Back",
+  "value": null,
+  "states": [],
+  "rect": [
+   10,
+   95,
+   40,
+   125
+  ],
+  "rid": null,
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 8,
+  "parent": 6,
+  "role": "button",
+  "name": "Forward",
+  "value": null,
+  "states": [
+   "disabled"
+  ],
+  "rect": [
+   45,
+   95,
+   75,
+   125
+  ],
+  "rid": null,
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 9,
+  "parent": 6,
+  "role": "edit",
+  "name": "Address",
+  "value": "C:\\Users\\corea\\Documents",
+  "states": [],
+  "rect": [
+   120,
+   95,
+   900,
+   125
+  ],
+  "rid": "addressEditBox",
+  "actions": [
+   "set_text"
+  ]
+ },
+ {
+  "i": 10,
+  "parent": 6,
+  "role": "edit",
+  "name": "Search Documents",
+  "value": "",
+  "states": [],
+  "rect": [
+   910,
+   95,
+   1270,
+   125
+  ],
+  "rid": "SearchEditBox",
+  "actions": [
+   "set_text"
+  ]
+ },
+ {
+  "i": 11,
+  "parent": 1,
+  "role": "tree",
+  "name": "Navigation pane",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   130,
+   250,
+   720
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 12,
+  "parent": 11,
+  "role": "treeitem",
+  "name": "Desktop",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   130,
+   250,
+   150
+  ],
+  "rid": null,
+  "actions": [
+   "select"
+  ]
+ },
+ {
+  "i": 13,
+  "parent": 11,
+  "role": "treeitem",
+  "name": "Documents",
+  "value": null,
+  "states": [
+   "selected",
+   "expanded"
+  ],
+  "rect": [
+   0,
+   150,
+   250,
+   170
+  ],
+  "rid": null,
+  "actions": [
+   "select",
+   "expand"
+  ]
+ },
+ {
+  "i": 14,
+  "parent": 13,
+  "role": "treeitem",
+  "name": "Clark",
+  "value": null,
+  "states": [],
+  "rect": [
+   20,
+   170,
+   250,
+   190
+  ],
+  "rid": null,
+  "actions": [
+   "select",
+   "expand"
+  ]
+ },
+ {
+  "i": 15,
+  "parent": 11,
+  "role": "treeitem",
+  "name": "Downloads",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   190,
+   250,
+   210
+  ],
+  "rid": null,
+  "actions": [
+   "select",
+   "expand"
+  ]
+ },
+ {
+  "i": 16,
+  "parent": 1,
+  "role": "list",
+  "name": "Items View",
+  "value": null,
+  "states": [],
+  "rect": [
+   250,
+   130,
+   1280,
+   690
+  ],
+  "rid": "listview",
+  "actions": [
+   "scroll"
+  ]
+ },
+ {
+  "i": 17,
+  "parent": 16,
+  "role": "group",
+  "name": "Today",
+  "value": null,
+  "states": [],
+  "rect": [
+   250,
+   130,
+   1280,
+   150
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 18,
+  "parent": 17,
+  "role": "listitem",
+  "name": "notes.txt",
+  "value": null,
+  "states": [
+   "selected"
+  ],
+  "rect": [
+   250,
+   150,
+   1280,
+   170
+  ],
+  "rid": null,
+  "actions": [
+   "select",
+   "click"
+  ]
+ },
+ {
+  "i": 19,
+  "parent": 17,
+  "role": "listitem",
+  "name": "plan.docx",
+  "value": null,
+  "states": [],
+  "rect": [
+   250,
+   170,
+   1280,
+   190
+  ],
+  "rid": null,
+  "actions": [
+   "select",
+   "click"
+  ]
+ },
+ {
+  "i": 20,
+  "parent": 16,
+  "role": "group",
+  "name": "Earlier this year",
+  "value": null,
+  "states": [],
+  "rect": [
+   250,
+   190,
+   1280,
+   210
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 21,
+  "parent": 20,
+  "role": "listitem",
+  "name": "taxes",
+  "value": null,
+  "states": [],
+  "rect": [
+   250,
+   210,
+   1280,
+   230
+  ],
+  "rid": null,
+  "actions": [
+   "select",
+   "click",
+   "expand"
+  ]
+ },
+ {
+  "i": 22,
+  "parent": 20,
+  "role": "listitem",
+  "name": "old photo.png",
+  "value": null,
+  "states": [
+   "offscreen"
+  ],
+  "rect": [
+   250,
+   2000,
+   1280,
+   2020
+  ],
+  "rid": null,
+  "actions": [
+   "select",
+   "click"
+  ]
+ },
+ {
+  "i": 23,
+  "parent": 1,
+  "role": "statusbar",
+  "name": "Status Bar",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   690,
+   1280,
+   720
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 24,
+  "parent": 23,
+  "role": "text",
+  "name": "4 items",
+  "value": null,
+  "states": [],
+  "rect": [
+   10,
+   695,
+   100,
+   715
+  ],
+  "rid": null,
+  "actions": []
+ }
+]

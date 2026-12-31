@@ -1,0 +1,18 @@
+{
+  "seq": 9,
+  "type": "health",
+  "samples": [
+    {
+      "kind": "heart_rate",
+      "start": "2026-12-09T08:30:00.123456Z",
+      "end": "2026-12-09T08:30:00.123456Z",
+      "value": 71.5,
+      "low": 64.0,
+      "high": 90.0,
+      "id": "hr:1"
+    }
+  ],
+  "removed": [
+    "hr:0"
+  ]
+}

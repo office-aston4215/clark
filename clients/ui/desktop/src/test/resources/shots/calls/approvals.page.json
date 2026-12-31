@@ -1,0 +1,101 @@
+{
+ "approvals": [
+  {
+   "id": "p1",
+   "summary": "gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"minsu.kim@acme.com\", \"subject\": \"Re: 계약서 검토\", \"body\": \"안녕하세요, 민수 님.\\n검토 후 오늘 6시 전에 회신드리겠습니다.\"}",
+   "state": "pending",
+   "created_at": "2026-12-20T14:06:00+09:00",
+   "decided_at": null,
+   "decided_via": null,
+   "tool": "gmail_send",
+   "asked": "검토 후 6시 전에 회신한다고 답장 보내줘.",
+   "title": "Answer the contract review thread",
+   "task_id": "k1",
+   "args": {
+    "account": "me@gmail.com",
+    "to": "minsu.kim@acme.com",
+    "subject": "Re: 계약서 검토",
+    "body": "안녕하세요, 민수 님.\n검토 후 오늘 6시 전에 회신드리겠습니다."
+   }
+  },
+  {
+   "id": "p2",
+   "summary": "gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"sales@acme.com\", \"subject\": \"Q1 vendor sheet\", \"body\": \"…\"}",
+   "state": "executed",
+   "created_at": "2026-12-20T10:12:00+09:00",
+   "decided_at": "2026-12-20T10:15:00+09:00",
+   "decided_via": "android",
+   "tool": "gmail_send",
+   "args": {
+    "account": "me@gmail.com",
+    "to": "sales@acme.com",
+    "subject": "Q1 vendor sheet",
+    "body": "…"
+   }
+  },
+  {
+   "id": "p3",
+   "summary": "gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"jiwoo.park@acme.com\", \"subject\": \"Invoice reminder\", \"body\": \"…\"}",
+   "state": "executed",
+   "created_at": "2026-12-19T10:12:00+09:00",
+   "decided_at": "2026-12-19T10:15:00+09:00",
+   "decided_via": "windows",
+   "tool": "gmail_send",
+   "args": {
+    "account": "me@gmail.com",
+    "to": "jiwoo.park@acme.com",
+    "subject": "Invoice reminder",
+    "body": "…"
+   }
+  },
+  {
+   "id": "p4",
+   "summary": "gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"newsletters@example.com\", \"subject\": \"Unsubscribe\", \"body\": \"…\"}",
+   "state": "denied",
+   "created_at": "2026-12-18T10:12:00+09:00",
+   "decided_at": "2026-12-18T10:15:00+09:00",
+   "decided_via": "windows",
+   "tool": "gmail_send",
+   "args": {
+    "account": "me@gmail.com",
+    "to": "newsletters@example.com",
+    "subject": "Unsubscribe",
+    "body": "…"
+   }
+  },
+  {
+   "id": "p5",
+   "summary": "gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"events@acme.com\", \"subject\": \"Meeting confirmation\", \"body\": \"…\"}",
+   "state": "executed",
+   "created_at": "2026-12-18T09:12:00+09:00",
+   "decided_at": "2026-12-18T09:15:00+09:00",
+   "decided_via": "android",
+   "tool": "gmail_send",
+   "args": {
+    "account": "me@gmail.com",
+    "to": "events@acme.com",
+    "subject": "Meeting confirmation",
+    "body": "…"
+   }
+  },
+  {
+   "id": "p6",
+   "summary": "gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"recruiter@example.com\", \"subject\": \"Re: Open position\", \"body\": \"…\"}",
+   "state": "denied",
+   "created_at": "2026-12-16T10:12:00+09:00",
+   "decided_at": "2026-12-16T10:15:00+09:00",
+   "decided_via": "android",
+   "tool": "gmail_send",
+   "args": {
+    "account": "me@gmail.com",
+    "to": "recruiter@example.com",
+    "subject": "Re: Open position",
+    "body": "…"
+   }
+  }
+ ],
+ "total": 39,
+ "approved": 35,
+ "decided": 38,
+ "declined": 3
+}

@@ -1,0 +1,7 @@
+{"items": [
+  {"kind": "message", "id": "e4", "at": "2026-12-20T05:08:00Z", "from": "core", "label": "conversation", "read": true, "streaming": true, "body": "work@acme.com 쪽 Gmail이 세 번 실패했습니다. 일시 오류로 보여 5분 뒤 다시 시도합니다. 그동안 "},
+  {"kind": "message", "id": "e3", "at": "2026-12-20T05:07:00Z", "from": "owner", "label": "conversation", "body": "지금 메일 상태 알려줘"},
+  {"kind": "message", "id": "e2", "at": "2026-12-20T05:01:00Z", "from": "core", "label": "error", "error": true, "read": true, "body": "Anthropic refused the call: rate limited\nPersonal key limited until 18:00 · moved to Work key"},
+  {"kind": "message", "id": "e1", "at": "2026-12-20T04:50:00Z", "from": "core", "label": "conversation", "read": true, "body": "오후 일정 정리했습니다."}
+],
+"state": {"core": {"state": "up", "working": false, "answering": false}, "emergency_stop": false, "approvals": [], "call": null, "conversation": null, "devices": []}}

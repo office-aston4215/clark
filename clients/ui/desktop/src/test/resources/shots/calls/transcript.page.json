@@ -1,0 +1,122 @@
+{
+ "items": [
+  {
+   "id": 1,
+   "role": "user",
+   "content": {
+    "text": "Event from gmail:\nfrom minsu.kim@acme.com · \"Re: 계약서 검토\""
+   },
+   "created_at": "2026-12-20T14:02:00+09:00"
+  },
+  {
+   "id": 2,
+   "role": "tool_call",
+   "content": {
+    "id": "c1",
+    "name": "gmail_read",
+    "args": {
+     "account": "me@gmail.com",
+     "id": "18c2…f1"
+    }
+   },
+   "created_at": "2026-12-20T14:03:00+09:00"
+  },
+  {
+   "id": 3,
+   "role": "tool_result",
+   "content": {
+    "id": "c1",
+    "output": "2 attachments, 1,240 words"
+   },
+   "created_at": "2026-12-20T14:03:00+09:00"
+  },
+  {
+   "id": 4,
+   "role": "tool_call",
+   "content": {
+    "id": "c2",
+    "name": "memory_search",
+    "args": {
+     "query": "Minsu Kim contract"
+    }
+   },
+   "created_at": "2026-12-20T14:04:00+09:00"
+  },
+  {
+   "id": 5,
+   "role": "tool_result",
+   "content": {
+    "id": "c2",
+    "output": "6 memories"
+   },
+   "created_at": "2026-12-20T14:04:00+09:00"
+  },
+  {
+   "id": 6,
+   "role": "tool_call",
+   "content": {
+    "id": "c3",
+    "name": "task_split",
+    "args": {
+     "title": "Compare the two versions",
+     "body": "Diff of the 2nd revision",
+     "agent": "research"
+    }
+   },
+   "created_at": "2026-12-20T14:05:00+09:00"
+  },
+  {
+   "id": 7,
+   "role": "tool_result",
+   "content": {
+    "id": "c3",
+    "output": "done in 48 s"
+   },
+   "created_at": "2026-12-20T14:05:00+09:00"
+  },
+  {
+   "id": 8,
+   "role": "assistant",
+   "content": {
+    "text": "검토 후 오늘 6시 전에 회신드리겠습니다. 첨부해 주신 2차 수정본 기준으로 보겠습니다."
+   },
+   "created_at": "2026-12-20T14:06:00+09:00"
+  },
+  {
+   "id": 9,
+   "role": "tool_call",
+   "content": {
+    "id": "c4",
+    "name": "gmail_send",
+    "args": {
+     "account": "me@gmail.com",
+     "to": "minsu.kim@acme.com",
+     "subject": "Re: 계약서 검토",
+     "body": "안녕하세요, 민수 님.\n검토 후 오늘 6시 전에 회신드리겠습니다."
+    },
+    "call": "tc4"
+   },
+   "created_at": "2026-12-20T14:06:00+09:00"
+  },
+  {
+   "id": 10,
+   "role": "tool_result",
+   "content": {
+    "id": "c4",
+    "output": "Waiting for the owner's approval: gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"minsu.kim@acme.com\", \"subject\": \"Re: 계약서 검토\", \"body\": \"안녕하세요, 민수 님.\\n검토 후 오늘 6시 전에 회신드리겠습니다.\"}. Do not close the task; end your turn. The decision and the result come back as a new input."
+   },
+   "created_at": "2026-12-20T14:06:00+09:00"
+  }
+ ],
+ "tool_calls": [
+  {
+   "id": "tc4",
+   "tool": "gmail_send",
+   "finished_at": "2026-12-20T14:06:00+09:00",
+   "outcome": {
+    "ok": true,
+    "state": "none"
+   }
+  }
+ ]
+}

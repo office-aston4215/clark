@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <!-- What Samsung Health writes to Health Connect; the owner allows it on the permissions page. Read only. -->
+    <uses-permission android:name="android.permission.health.READ_HEART_RATE" />
+    <uses-permission android:name="android.permission.health.READ_OXYGEN_SATURATION" />
+    <uses-permission android:name="android.permission.health.READ_BLOOD_PRESSURE" />
+    <uses-permission android:name="android.permission.health.READ_STEPS" />
+    <uses-permission android:name="android.permission.health.READ_SLEEP" />
+    <uses-permission android:name="android.permission.health.READ_HEALTH_DATA_IN_BACKGROUND" />
+
+    <application>
+        <!-- Android asks for a page that says why health data is read. -->
+        <activity-alias android:name=".HealthRationale" android:exported="true" android:targetActivity=".SignInActivity"
+            android:permission="android.permission.START_VIEW_PERMISSION_USAGE">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE" />
+                <category android:name="android.intent.category.HEALTH_PERMISSIONS" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- "Open Clark" on the page a pairing QR code opens (Devices, Add device). Any page can send it: it only fills
+             in the setup's first step. -->
+        <activity-alias android:name=".PairLink" android:exported="true" android:targetActivity=".SignInActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="clark" android:host="pair" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- The library's door for the separate Health Connect app of Android 13 and older, open to every app. From
+             Android 14 (our minSdk) the client talks to the system's own service. -->
+        <service android:name="androidx.health.platform.client.impl.sdkservice.HealthDataSdkService" tools:node="remove" />
+    </application>
+</manifest>

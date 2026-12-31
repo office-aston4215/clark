@@ -1,0 +1,105 @@
+{
+ "read_at": "2026-12-20T14:02:00+09:00",
+ "providers": [
+  {
+   "provider": "anthropic",
+   "state": "ok",
+   "key": "Key “main”",
+   "read_at": "2026-12-20T14:02:00+09:00",
+   "new_since": null,
+   "models": [
+    {
+     "id": "claude-opus-5-6",
+     "name": "Claude Opus 5.6",
+     "context": 1000000,
+     "line": "claude-opus",
+     "first": true,
+     "new": false,
+     "until": null
+    },
+    {
+     "id": "claude-sonnet-5-5",
+     "name": "Claude Sonnet 5.5",
+     "context": 1000000,
+     "line": "claude-sonnet",
+     "first": true,
+     "new": false,
+     "until": null
+    },
+    {
+     "id": "claude-haiku-5-5",
+     "name": "Claude Haiku 5.5",
+     "context": 200000,
+     "line": "claude-haiku",
+     "first": true,
+     "new": false,
+     "until": "2026-12-20T16:40:00+09:00"
+    },
+    {
+     "id": "claude-opus-5-5",
+     "name": "Claude Opus 5.5",
+     "context": 200000,
+     "line": "claude-opus",
+     "first": false,
+     "new": false,
+     "until": null
+    }
+   ]
+  },
+  {
+   "provider": "openai",
+   "state": "ok",
+   "key": "ChatGPT sign-in",
+   "read_at": "2026-12-20T14:02:00+09:00",
+   "new_since": "2026-12-18T00:00:00+09:00",
+   "models": [
+    {
+     "id": "gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "context": null,
+     "line": "gpt-astra",
+     "first": true,
+     "new": true,
+     "until": null
+    },
+    {
+     "id": "gpt-6.2-sol",
+     "name": "GPT-6.2 Sol",
+     "context": null,
+     "line": "gpt-sol",
+     "first": true,
+     "new": false,
+     "until": null
+    }
+   ]
+  },
+  {
+   "provider": "google",
+   "state": "no_key",
+   "key": null,
+   "read_at": null,
+   "new_since": null,
+   "models": []
+  },
+  {
+   "provider": "local",
+   "state": "ok",
+   "key": null,
+   "read_at": null,
+   "new_since": null,
+   "models": [
+    {
+     "id": "qwen3-8b",
+     "name": "qwen3-8b",
+     "context": null,
+     "line": "qwen3-8b",
+     "first": true,
+     "new": false,
+     "until": null,
+     "bytes": 5200000000,
+     "loaded": true
+    }
+   ]
+  }
+ ]
+}

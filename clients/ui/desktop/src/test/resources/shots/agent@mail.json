@@ -1,0 +1,215 @@
+{
+ "agent": {
+  "slug": "mail",
+  "name": "Mail",
+  "system_prompt": "메일을 읽고, 답장이 필요한 건 초안을 써서 내 승인을 받은 뒤 보낸다.\n계약, 결제 관련 메일은 high로 보고한다.\n뉴스레터는 라벨만 붙이고 보고하지 않는다.",
+  "model": {
+   "provider": "anthropic",
+   "model": "claude-sonnet-5-5"
+  },
+  "permissions": {
+   "google_accounts": [
+    "me@gmail.com",
+    "work@acme.com"
+   ],
+   "paths": [
+    "D:\\Mail\\attachments"
+   ],
+   "web": true, "approval": ["gmail_send"],
+   "memory": "write"
+  },
+  "workspace": "mail/",
+  "enabled": true,
+  "human_channel": false,
+  "created_by": "owner",
+  "group": "Work",
+  "description": "Reads and answers Gmail",
+  "state": "needs_you",
+  "last": "2026-12-20T14:06:00+09:00",
+  "asks": 1,
+  "activity": "gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"minsu.kim@acme.com\", \"subject\": \"Re: 계약서 검토\", \"body\": \"안녕하세요, 민수 님.\\n검토 후 오늘 6시 전에 회신드리겠습니다.\"}",
+  "today": 9,
+  "conversation": null,
+  "model_gone": null,
+  "problems": []
+ },
+ "routes_to": [
+  "clark",
+  "research",
+  "files"
+ ],
+ "triggers": [
+  {
+   "id": "t1",
+   "kind": "gmail",
+   "spec": {
+    "account": "me@gmail.com",
+    "label": "INBOX"
+   },
+   "enabled": true,
+   "problem": null,
+   "line": "",
+   "url": null,
+   "week": [
+    14,
+    12,
+    16,
+    3,
+    2,
+    21,
+    18
+   ],
+   "last": "2026-12-20T14:05:00+09:00",
+   "next": null
+  },
+  {
+   "id": "t2",
+   "kind": "schedule",
+   "spec": {
+    "cron": "0 9 * * *",
+    "timezone": "Asia/Seoul"
+   },
+   "enabled": true,
+   "problem": null,
+   "line": "",
+   "url": null,
+   "week": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "last": "2026-12-20T09:00:00+09:00",
+   "next": "2026-12-21T09:00:00+09:00"
+  },
+  {
+   "id": "t3",
+   "kind": "webhook",
+   "spec": {
+    "auth": "hmac"
+   },
+   "enabled": false,
+   "problem": null,
+   "line": "",
+   "url": "https://clark-ui.example.com/hook/mail-7f2c",
+   "week": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "last": "2026-12-09T09:00:00+09:00",
+   "next": null
+  }
+ ],
+ "tasks": [
+  {
+   "id": "k1",
+   "title": "Answer the contract review thread",
+   "state": "waiting",
+   "parent": null,
+   "created_at": "2026-12-20T14:04:00+09:00",
+   "heartbeat_at": "2026-12-20T14:06:00+09:00",
+   "restarts": 0,
+   "closed_at": null,
+   "stalled": false,
+   "asks": true,
+   "line": "gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"minsu.kim@acme.com\", \"subject\": \"Re: 계약서 검토\", \"body\": \"안녕하세요, 민수 님.\\n검토 후 오늘 6시 전에 회신드리겠습니다.\"} waits for your approval"
+  },
+  {
+   "id": "k2",
+   "title": "Draft the reply to Minsu Kim",
+   "state": "waiting",
+   "parent": "k1",
+   "created_at": "2026-12-20T14:06:00+09:00",
+   "heartbeat_at": "2026-12-20T14:06:00+09:00",
+   "restarts": 0,
+   "closed_at": null,
+   "stalled": false,
+   "asks": false,
+   "line": ""
+  },
+  {
+   "id": "k5",
+   "title": "Summarise the Q1 vendor thread",
+   "state": "running",
+   "parent": null,
+   "created_at": "2026-12-20T13:10:00+09:00",
+   "heartbeat_at": "2026-12-20T13:20:00+09:00",
+   "restarts": 0,
+   "closed_at": null,
+   "stalled": true,
+   "asks": false,
+   "line": ""
+  },
+  {
+   "id": "k3",
+   "title": "Ask Research for the 2nd revision diff",
+   "state": "done",
+   "parent": "k1",
+   "created_at": "2026-12-20T14:05:00+09:00",
+   "heartbeat_at": "2026-12-20T14:05:00+09:00",
+   "restarts": 0,
+   "closed_at": "2026-12-20T14:05:40+09:00",
+   "stalled": false,
+   "asks": false,
+   "line": ""
+  },
+  {
+   "id": "k4",
+   "title": "Sort today's newsletters",
+   "state": "done",
+   "parent": null,
+   "created_at": "2026-12-20T13:30:00+09:00",
+   "heartbeat_at": "2026-12-20T13:40:00+09:00",
+   "restarts": 0,
+   "closed_at": "2026-12-20T13:40:00+09:00",
+   "stalled": false,
+   "asks": false,
+   "line": ""
+  },
+  {
+   "id": "k6",
+   "title": "Create ACME-212 in Linear",
+   "state": "done",
+   "parent": null,
+   "created_at": "2026-12-20T11:00:00+09:00",
+   "heartbeat_at": "2026-12-20T11:02:00+09:00",
+   "restarts": 0,
+   "closed_at": "2026-12-20T11:02:00+09:00",
+   "stalled": false,
+   "asks": false,
+   "line": ""
+  }
+ ],
+ "events": [
+  {
+   "id": "e1",
+   "source": "gmail.message",
+   "state": "failing",
+   "attempts": 3,
+   "retry_at": null,
+   "last_error": "Gmail 503",
+   "created_at": "2026-12-20T13:50:00+09:00"
+  },
+  {
+   "id": "e2",
+   "source": "gmail.message",
+   "state": "taken",
+   "attempts": 1,
+   "retry_at": null,
+   "last_error": null,
+   "created_at": "2026-12-20T14:04:00+09:00"
+  }
+ ],
+ "routes_from": [
+  "clark",
+  "research"
+ ]
+}

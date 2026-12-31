@@ -1,0 +1,76 @@
+{
+  "type": "act",
+  "seq": 2,
+  "actions": [
+    {
+      "op": "click",
+      "target": 3,
+      "expect": {
+        "role": "button",
+        "name": "Sign in"
+      },
+      "text": null,
+      "typed": null,
+      "keys": null,
+      "direction": null,
+      "x": null,
+      "y": null,
+      "x2": null,
+      "y2": null,
+      "ms": null,
+      "app": null,
+      "url": null,
+      "seconds": null,
+      "width": null,
+      "height": null,
+      "monitor": null
+    },
+    {
+      "op": "type",
+      "target": null,
+      "expect": null,
+      "text": null,
+      "typed": {
+        "value": "<placeholder, not a secret>",
+        "apps": [
+          "notepad.exe"
+        ],
+        "sites": [],
+        "part": "password"
+      },
+      "keys": null,
+      "direction": null,
+      "x": null,
+      "y": null,
+      "x2": null,
+      "y2": null,
+      "ms": null,
+      "app": null,
+      "url": null,
+      "seconds": null,
+      "width": null,
+      "height": null,
+      "monitor": null
+    },
+    {
+      "op": "open_link",
+      "target": null,
+      "expect": null,
+      "text": null,
+      "typed": null,
+      "keys": null,
+      "direction": null,
+      "x": null,
+      "y": null,
+      "x2": null,
+      "y2": null,
+      "ms": null,
+      "app": null,
+      "url": "https://example.com",
+      "seconds": null,
+      "width": null,
+      "height": null,
+      "monitor": null
+    }
+  ]
+}

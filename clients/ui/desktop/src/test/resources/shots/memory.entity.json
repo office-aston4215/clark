@@ -1,0 +1,617 @@
+{
+ "id": "e-minsu",
+ "name": "Minsu Kim",
+ "type": "person",
+ "aliases": [
+  "김민수",
+  "minsu.kim@acme.com"
+ ],
+ "created_at": "2026-10-01T10:00:00+09:00",
+ "owner": false,
+ "count": 48,
+ "relations": 21,
+ "memories": [
+  {
+   "id": "m1",
+   "content": "민수 님은 목요일 오후 회의를 선호",
+   "status": "active",
+   "writer": "owner",
+   "created_at": "2026-12-20T14:20:00+09:00",
+   "new": true,
+   "stale": false
+  },
+  {
+   "id": "m2",
+   "content": "계약서 검토 회신은 오늘 18시 전",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-12-20T14:04:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "m5",
+   "content": "민수 님은 Acme 법무팀 소속",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-12-03T10:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "m6",
+   "content": "지우 님과 같은 팀, 인보이스 담당",
+   "status": "active",
+   "writer": "agent:voice",
+   "created_at": "2026-11-28T10:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "m7",
+   "content": "민수 님 연락은 메일이 우선, 전화는 급할 때만",
+   "status": "active",
+   "writer": "owner",
+   "created_at": "2026-11-20T10:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "m12",
+   "content": "판교 사무실 3층에서 근무",
+   "status": "active",
+   "writer": "agent:calendar",
+   "created_at": "2026-11-12T10:00:00+09:00",
+   "new": false,
+   "stale": true
+  },
+  {
+   "id": "mf0",
+   "content": "민수 님과 메일로 연락",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-11T10:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf1",
+   "content": "민수 님은 오후에 통화가 편함",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-11T11:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf2",
+   "content": "민수 님 명함 정보 저장",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-11T12:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf3",
+   "content": "법무 검토는 보통 이틀 걸림",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-11T13:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf4",
+   "content": "회의록은 메일로 공유",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-11T14:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf5",
+   "content": "민수 님과 메일로 연락",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-10T15:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf6",
+   "content": "민수 님은 오후에 통화가 편함",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-10T16:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf7",
+   "content": "민수 님 명함 정보 저장",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-10T17:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf8",
+   "content": "법무 검토는 보통 이틀 걸림",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-10T18:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf9",
+   "content": "회의록은 메일로 공유",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-10T19:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf10",
+   "content": "민수 님과 메일로 연락",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-09T10:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf11",
+   "content": "민수 님은 오후에 통화가 편함",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-09T11:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf12",
+   "content": "민수 님 명함 정보 저장",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-09T12:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf13",
+   "content": "법무 검토는 보통 이틀 걸림",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-09T13:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf14",
+   "content": "회의록은 메일로 공유",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-09T14:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf15",
+   "content": "민수 님과 메일로 연락",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-08T15:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf16",
+   "content": "민수 님은 오후에 통화가 편함",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-08T16:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf17",
+   "content": "민수 님 명함 정보 저장",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-08T17:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf18",
+   "content": "법무 검토는 보통 이틀 걸림",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-08T18:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf19",
+   "content": "회의록은 메일로 공유",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-08T19:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf20",
+   "content": "민수 님과 메일로 연락",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-07T10:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf21",
+   "content": "민수 님은 오후에 통화가 편함",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-07T11:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf22",
+   "content": "민수 님 명함 정보 저장",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-07T12:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf23",
+   "content": "법무 검토는 보통 이틀 걸림",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-07T13:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf24",
+   "content": "회의록은 메일로 공유",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-07T14:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf25",
+   "content": "민수 님과 메일로 연락",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-06T15:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf26",
+   "content": "민수 님은 오후에 통화가 편함",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-06T16:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf27",
+   "content": "민수 님 명함 정보 저장",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-06T17:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf28",
+   "content": "법무 검토는 보통 이틀 걸림",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-06T18:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf29",
+   "content": "회의록은 메일로 공유",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-06T19:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf30",
+   "content": "민수 님과 메일로 연락",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-05T10:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf31",
+   "content": "민수 님은 오후에 통화가 편함",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-05T11:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf32",
+   "content": "민수 님 명함 정보 저장",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-05T12:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf33",
+   "content": "법무 검토는 보통 이틀 걸림",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-05T13:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf34",
+   "content": "회의록은 메일로 공유",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-05T14:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf35",
+   "content": "민수 님과 메일로 연락",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-04T15:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf36",
+   "content": "민수 님은 오후에 통화가 편함",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-04T16:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf37",
+   "content": "민수 님 명함 정보 저장",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-04T17:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf38",
+   "content": "법무 검토는 보통 이틀 걸림",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-04T18:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf39",
+   "content": "회의록은 메일로 공유",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-04T19:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf40",
+   "content": "민수 님과 메일로 연락",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-03T10:00:00+09:00",
+   "new": false,
+   "stale": false
+  },
+  {
+   "id": "mf41",
+   "content": "민수 님은 오후에 통화가 편함",
+   "status": "active",
+   "writer": "agent:mail",
+   "created_at": "2026-11-03T11:00:00+09:00",
+   "new": false,
+   "stale": false
+  }
+ ],
+ "neighbors": [
+  {
+   "id": "e-you",
+   "name": "나",
+   "type": "person",
+   "count": 612,
+   "owner": true,
+   "predicate": "works_with"
+  },
+  {
+   "id": "e-contract",
+   "name": "Contract review",
+   "type": "project",
+   "count": 23,
+   "owner": false,
+   "predicate": "waits_for_a_reply"
+  },
+  {
+   "id": "e-acme",
+   "name": "Acme Corp",
+   "type": "organization",
+   "count": 19,
+   "owner": false,
+   "predicate": "works_at"
+  },
+  {
+   "id": "z31",
+   "name": "Doyun Shin",
+   "type": "person",
+   "count": 7,
+   "owner": false,
+   "predicate": "knows"
+  },
+  {
+   "id": "z293",
+   "name": "Seoyeon Song",
+   "type": "person",
+   "count": 6,
+   "owner": false,
+   "predicate": "knows"
+  },
+  {
+   "id": "z41",
+   "name": "Bluepoint Partners",
+   "type": "organization",
+   "count": 5,
+   "owner": false,
+   "predicate": "works_at"
+  },
+  {
+   "id": "z235",
+   "name": "Bluepoint Bank",
+   "type": "organization",
+   "count": 4,
+   "owner": false,
+   "predicate": "works_at"
+  },
+  {
+   "id": "z236",
+   "name": "Office move renewal",
+   "type": "project",
+   "count": 4,
+   "owner": false,
+   "predicate": "works_on"
+  },
+  {
+   "id": "z274",
+   "name": "Yuna Shin",
+   "type": "person",
+   "count": 4,
+   "owner": false,
+   "predicate": "knows"
+  },
+  {
+   "id": "z384",
+   "name": "Dentist Dec 11",
+   "type": "event",
+   "count": 3,
+   "owner": false,
+   "predicate": "attends"
+  },
+  {
+   "id": "z226",
+   "name": "Dinner Nov 25",
+   "type": "event",
+   "count": 3,
+   "owner": false,
+   "predicate": "attends"
+  },
+  {
+   "id": "z261",
+   "name": "Seoyeon Shin",
+   "type": "person",
+   "count": 3,
+   "owner": false,
+   "predicate": "knows"
+  },
+  {
+   "id": "z263",
+   "name": "Training Jan 8",
+   "type": "event",
+   "count": 3,
+   "owner": false,
+   "predicate": "attends"
+  },
+  {
+   "id": "z191",
+   "name": "Workshop Dec 22",
+   "type": "event",
+   "count": 3,
+   "owner": false,
+   "predicate": "attends"
+  },
+  {
+   "id": "z64",
+   "name": "Areum Song",
+   "type": "person",
+   "count": 2,
+   "owner": false,
+   "predicate": "knows"
+  },
+  {
+   "id": "z179",
+   "name": "Garam Bank",
+   "type": "organization",
+   "count": 2,
+   "owner": false,
+   "predicate": "works_at"
+  },
+  {
+   "id": "z198",
+   "name": "Hiring 2025",
+   "type": "project",
+   "count": 2,
+   "owner": false,
+   "predicate": "works_on"
+  },
+  {
+   "id": "z219",
+   "name": "Junho Choi",
+   "type": "person",
+   "count": 2,
+   "owner": false,
+   "predicate": "knows"
+  },
+  {
+   "id": "z50",
+   "name": "Sora Oh",
+   "type": "person",
+   "count": 2,
+   "owner": false,
+   "predicate": "knows"
+  },
+  {
+   "id": "z163",
+   "name": "Onboarding renewal",
+   "type": "project",
+   "count": 1,
+   "owner": false,
+   "predicate": "works_on"
+  },
+  {
+   "id": "z313",
+   "name": "Workshop Oct 17",
+   "type": "event",
+   "count": 1,
+   "owner": false,
+   "predicate": "attends"
+  }
+ ]
+}

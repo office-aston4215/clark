@@ -1,0 +1,4 @@
+*.sh text eol=lf
+contracts/** text eol=lf
+clients/android/gradlew text eol=lf
+.githooks/* text eol=lf

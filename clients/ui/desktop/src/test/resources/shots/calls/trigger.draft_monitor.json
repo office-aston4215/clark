@@ -1,0 +1,1 @@
+{"tool": "list_issues", "args": {"assignee": "me"}, "summary": "Issues assigned to you.", "read_only": true}

@@ -1,0 +1,65 @@
+{
+ "sessions": [
+  {
+   "id": "s1",
+   "agent_id": "a",
+   "task_id": "x",
+   "provider": "anthropic",
+   "model": "claude-sonnet-5-5",
+   "state": "running",
+   "started_at": "2026-12-20T14:04:00+09:00",
+   "ended_at": null,
+   "title": "Contract review thread",
+   "tool_calls": 6
+  },
+  {
+   "id": "s2",
+   "agent_id": "a",
+   "task_id": "x",
+   "provider": "anthropic",
+   "model": "claude-sonnet-5-5",
+   "state": "done",
+   "started_at": "2026-12-20T13:40:00+09:00",
+   "ended_at": null,
+   "title": "Newsletters",
+   "tool_calls": 12
+  },
+  {
+   "id": "s3",
+   "agent_id": "a",
+   "task_id": "x",
+   "provider": "anthropic",
+   "model": "claude-sonnet-5-5",
+   "state": "done",
+   "started_at": "2026-12-20T13:38:00+09:00",
+   "ended_at": null,
+   "title": "Inbox check",
+   "tool_calls": 4
+  },
+  {
+   "id": "s4",
+   "agent_id": "a",
+   "task_id": "x",
+   "provider": "anthropic",
+   "model": "claude-sonnet-5-5",
+   "state": "done",
+   "started_at": "2026-12-20T11:02:00+09:00",
+   "ended_at": null,
+   "title": "Linear ticket",
+   "tool_calls": 3
+  },
+  {
+   "id": "s5",
+   "agent_id": "a",
+   "task_id": "x",
+   "provider": "anthropic",
+   "model": "claude-sonnet-5-5",
+   "state": "done",
+   "started_at": "2026-12-20T09:00:00+09:00",
+   "ended_at": null,
+   "title": "Morning summary",
+   "tool_calls": 9
+  }
+ ],
+ "total": 128
+}

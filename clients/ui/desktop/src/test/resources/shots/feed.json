@@ -1,0 +1,10 @@
+{"items": [
+  {"kind": "message", "id": "m1", "at": "2026-12-20T05:02:00Z", "from": "core", "label": "report", "body": "계약서 검토 요청이 도착했습니다. 김민수 님이 오늘 18시까지 회신을 기다립니다.", "read": true},
+  {"kind": "message", "id": "m2", "at": "2026-12-20T05:02:30Z", "from": "owner", "label": "conversation", "body": "오늘 오후 일정이랑 급한 메일 정리해줘."},
+  {"kind": "message", "id": "m3", "at": "2026-12-20T05:03:00Z", "from": "core", "label": "conversation", "body": "오후에는 15시 디자인 리뷰 하나뿐입니다. 급한 메일은 김민수 님의 계약서 검토 요청 1건이고, 마감은 오늘 18시입니다.", "read": true},
+  {"kind": "message", "id": "m4", "at": "2026-12-20T05:04:00Z", "from": "owner", "label": "conversation", "body": "검토 후 6시 전에 회신한다고 답장 보내줘."},
+  {"kind": "message", "id": "m5", "at": "2026-12-20T05:05:00Z", "from": "core", "label": "report", "body": "승인되면 바로 보내겠습니다. 15시 디자인 리뷰 자료도 정리해 둘까요?", "read": false}
+], "state": {"core": {"state": "up", "working": false, "answering": false}, 
+  "emergency_stop": false, "reports": 1, "approvals": [{"id": "a1", "agent": "mail", "tool": "gmail_send", "summary": "gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"minsu.kim@acme.com\", \"subject\": \"Re: 계약서 검토\", \"body\": \"안녕하세요, 민수 님.\\n검토 후 오늘 6시 전에 회신드리겠습니다.\"}", "at": "2026-12-20T05:04:30Z"}],
+  "call": null, "conversation": null, "devices": []
+}}

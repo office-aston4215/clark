@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phone Use. The service reads windows on demand; its touch-start events, which only touch
+     exploration sends, are the owner's last input (not while Clark acts; else `earView` hears it). Touch exploration
+     is on only while Clark holds the phone: it is the touch lock (ControlService.lockTouch).
+     Its window events tell the foreground app and, while Clark holds the phone, whether
+     the owner opened the home or recents screen or the shade (SystemUse). No key filtering:
+     the side key's take-back is the screen-off it causes, and a gesture back sends no key to apps
+     targeting Android 16 or later, so the consent dialog does not list key observation. Content-change events
+     only tell the settle after an action that the screen is still changing (no content is read from them). -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/control_description"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowsChanged|typeTouchInteractionStart|typeWindowContentChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows|flagReportViewIds"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:canRequestTouchExplorationMode="true"
+    android:canTakeScreenshot="true" />

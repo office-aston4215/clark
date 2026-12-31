@@ -1,0 +1,395 @@
+[
+ {
+  "i": 0,
+  "parent": null,
+  "role": "window",
+  "name": "Settings",
+  "value": null,
+  "states": [
+   "focused"
+  ],
+  "rect": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 1,
+  "parent": 0,
+  "role": "pane",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   0,
+   1280,
+   720
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 2,
+  "parent": 1,
+  "role": "pane",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   0,
+   320,
+   720
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 3,
+  "parent": 2,
+  "role": "edit",
+  "name": "Find a setting",
+  "value": "",
+  "states": [],
+  "rect": [
+   10,
+   60,
+   310,
+   100
+  ],
+  "rid": "SettingsSearchBox",
+  "actions": [
+   "set_text"
+  ]
+ },
+ {
+  "i": 4,
+  "parent": 2,
+  "role": "list",
+  "name": "Navigation",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   110,
+   320,
+   700
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 5,
+  "parent": 4,
+  "role": "listitem",
+  "name": "System",
+  "value": null,
+  "states": [
+   "selected"
+  ],
+  "rect": [
+   0,
+   110,
+   320,
+   160
+  ],
+  "rid": null,
+  "actions": [
+   "select"
+  ]
+ },
+ {
+  "i": 6,
+  "parent": 4,
+  "role": "listitem",
+  "name": "Bluetooth & devices",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   160,
+   320,
+   210
+  ],
+  "rid": null,
+  "actions": [
+   "select"
+  ]
+ },
+ {
+  "i": 7,
+  "parent": 4,
+  "role": "listitem",
+  "name": "Network & internet",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   210,
+   320,
+   260
+  ],
+  "rid": null,
+  "actions": [
+   "select"
+  ]
+ },
+ {
+  "i": 8,
+  "parent": 4,
+  "role": "listitem",
+  "name": "Accounts",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   260,
+   320,
+   310
+  ],
+  "rid": null,
+  "actions": [
+   "select"
+  ]
+ },
+ {
+  "i": 9,
+  "parent": 1,
+  "role": "pane",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   320,
+   0,
+   1280,
+   720
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 10,
+  "parent": 9,
+  "role": "text",
+  "name": "System",
+  "value": null,
+  "states": [],
+  "rect": [
+   340,
+   20,
+   600,
+   60
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 11,
+  "parent": 9,
+  "role": "group",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   340,
+   80,
+   1260,
+   700
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 12,
+  "parent": 11,
+  "role": "listitem",
+  "name": "Display",
+  "value": null,
+  "states": [],
+  "rect": [
+   340,
+   80,
+   1260,
+   150
+  ],
+  "rid": null,
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 13,
+  "parent": 12,
+  "role": "text",
+  "name": "Display",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 14,
+  "parent": 12,
+  "role": "text",
+  "name": "Monitors, brightness, night light",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 15,
+  "parent": 11,
+  "role": "listitem",
+  "name": "Sound",
+  "value": null,
+  "states": [],
+  "rect": [
+   340,
+   150,
+   1260,
+   220
+  ],
+  "rid": null,
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 16,
+  "parent": 15,
+  "role": "text",
+  "name": "Sound",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 17,
+  "parent": 15,
+  "role": "text",
+  "name": "Volume levels, output, input",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 18,
+  "parent": 11,
+  "role": "group",
+  "name": "Night light",
+  "value": null,
+  "states": [],
+  "rect": [
+   340,
+   220,
+   1260,
+   290
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 19,
+  "parent": 18,
+  "role": "text",
+  "name": "Night light",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 20,
+  "parent": 18,
+  "role": "button",
+  "name": "Night light",
+  "value": "Off",
+  "states": [],
+  "rect": [
+   1180,
+   235,
+   1250,
+   275
+  ],
+  "rid": "NightLightToggle",
+  "actions": [
+   "toggle"
+  ]
+ },
+ {
+  "i": 21,
+  "parent": 11,
+  "role": "group",
+  "name": "Wi-Fi password",
+  "value": null,
+  "states": [],
+  "rect": [
+   340,
+   290,
+   1260,
+   360
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 22,
+  "parent": 21,
+  "role": "edit",
+  "name": "Network security key",
+  "value": null,
+  "states": [
+   "password",
+   "focused"
+  ],
+  "rect": [
+   400,
+   300,
+   900,
+   340
+  ],
+  "rid": "WifiKey",
+  "actions": [
+   "set_text"
+  ]
+ }
+]

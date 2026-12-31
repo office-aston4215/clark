@@ -1,0 +1,39 @@
+{
+ "task": {
+  "id": "k1",
+  "title": "Answer the contract review thread",
+  "state": "waiting",
+  "parent": null,
+  "created_at": "2026-12-20T14:04:00+09:00",
+  "heartbeat_at": "2026-12-20T14:06:00+09:00",
+  "restarts": 0,
+  "closed_at": null,
+  "stalled": false,
+  "asks": true,
+  "line": "gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"minsu.kim@acme.com\", \"subject\": \"Re: 계약서 검토\", \"body\": \"안녕하세요, 민수 님.\\n검토 후 오늘 6시 전에 회신드리겠습니다.\"} waits for your approval"
+ },
+ "cause": {
+  "kind": "trigger",
+  "from": "gmail",
+  "text": "Re: 계약서 검토"
+ },
+ "children": [],
+ "approvals": [
+  {
+   "id": "p1",
+   "tool": "gmail_send",
+   "summary": "gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"minsu.kim@acme.com\", \"subject\": \"Re: 계약서 검토\", \"body\": \"안녕하세요, 민수 님.\\n검토 후 오늘 6시 전에 회신드리겠습니다.\"}"
+  }
+ ],
+ "runs": [
+  {
+   "id": "s1",
+   "provider": "anthropic",
+   "model": "claude-sonnet-5-6",
+   "started_at": "2026-12-20T14:02:00+09:00",
+   "ended_at": null,
+   "tool_calls": 5,
+   "tokens": 38200
+  }
+ ]
+}

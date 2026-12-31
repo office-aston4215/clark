@@ -1,0 +1,308 @@
+[
+ {
+  "i": 0,
+  "parent": null,
+  "role": "window",
+  "name": "Settings",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   0,
+   1080,
+   2400
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 1,
+  "parent": 0,
+  "role": "framelayout",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   0,
+   1080,
+   2400
+  ],
+  "rid": "android:id/content",
+  "actions": []
+ },
+ {
+  "i": 2,
+  "parent": 1,
+  "role": "linearlayout",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   0,
+   1080,
+   2400
+  ],
+  "rid": null,
+  "actions": []
+ },
+ {
+  "i": 3,
+  "parent": 2,
+  "role": "framelayout",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   100,
+   1080,
+   300
+  ],
+  "rid": "com.android.settings:id/app_bar",
+  "actions": []
+ },
+ {
+  "i": 4,
+  "parent": 3,
+  "role": "imagebutton",
+  "name": "Navigate up",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   120,
+   120,
+   240
+  ],
+  "rid": "com.android.settings:id/up",
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 5,
+  "parent": 3,
+  "role": "textview",
+  "name": "Network & internet",
+  "value": null,
+  "states": [],
+  "rect": [
+   150,
+   150,
+   800,
+   220
+  ],
+  "rid": "com.android.settings:id/title",
+  "actions": []
+ },
+ {
+  "i": 6,
+  "parent": 2,
+  "role": "recyclerview",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   300,
+   1080,
+   2300
+  ],
+  "rid": "com.android.settings:id/recycler_view",
+  "actions": [
+   "scroll"
+  ]
+ },
+ {
+  "i": 7,
+  "parent": 6,
+  "role": "linearlayout",
+  "name": "Wi-Fi",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   300,
+   1080,
+   500
+  ],
+  "rid": null,
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 8,
+  "parent": 7,
+  "role": "textview",
+  "name": "Wi-Fi",
+  "value": null,
+  "states": [],
+  "rect": [
+   150,
+   320,
+   700,
+   380
+  ],
+  "rid": "android:id/title",
+  "actions": []
+ },
+ {
+  "i": 9,
+  "parent": 7,
+  "role": "textview",
+  "name": "Home-5G",
+  "value": null,
+  "states": [],
+  "rect": [
+   150,
+   390,
+   700,
+   440
+  ],
+  "rid": "android:id/summary",
+  "actions": []
+ },
+ {
+  "i": 10,
+  "parent": 7,
+  "role": "switch",
+  "name": "Wi-Fi",
+  "value": "On",
+  "states": [
+   "checked"
+  ],
+  "rect": [
+   900,
+   350,
+   1040,
+   450
+  ],
+  "rid": "android:id/switch_widget",
+  "actions": [
+   "click",
+   "toggle"
+  ]
+ },
+ {
+  "i": 11,
+  "parent": 6,
+  "role": "linearlayout",
+  "name": "Mobile network",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   500,
+   1080,
+   700
+  ],
+  "rid": null,
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 12,
+  "parent": 11,
+  "role": "textview",
+  "name": "Mobile network",
+  "value": null,
+  "states": [],
+  "rect": [
+   150,
+   520,
+   700,
+   580
+  ],
+  "rid": "android:id/title",
+  "actions": []
+ },
+ {
+  "i": 13,
+  "parent": 11,
+  "role": "textview",
+  "name": "KT",
+  "value": null,
+  "states": [],
+  "rect": [
+   150,
+   590,
+   700,
+   640
+  ],
+  "rid": "android:id/summary",
+  "actions": []
+ },
+ {
+  "i": 14,
+  "parent": 6,
+  "role": "linearlayout",
+  "name": "Airplane mode",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   700,
+   1080,
+   900
+  ],
+  "rid": null,
+  "actions": [
+   "click"
+  ]
+ },
+ {
+  "i": 15,
+  "parent": 14,
+  "role": "textview",
+  "name": "Airplane mode",
+  "value": null,
+  "states": [],
+  "rect": [
+   150,
+   720,
+   700,
+   780
+  ],
+  "rid": "android:id/title",
+  "actions": []
+ },
+ {
+  "i": 16,
+  "parent": 14,
+  "role": "switch",
+  "name": "Airplane mode",
+  "value": "Off",
+  "states": [],
+  "rect": [
+   900,
+   750,
+   1040,
+   850
+  ],
+  "rid": "android:id/switch_widget",
+  "actions": [
+   "click",
+   "toggle"
+  ]
+ },
+ {
+  "i": 17,
+  "parent": 6,
+  "role": "linearlayout",
+  "name": "",
+  "value": null,
+  "states": [],
+  "rect": [
+   0,
+   900,
+   1080,
+   902
+  ],
+  "rid": null,
+  "actions": []
+ }
+]

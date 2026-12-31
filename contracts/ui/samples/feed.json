@@ -1,0 +1,21 @@
+{
+  "type": "feed",
+  "request": "00000000-0000-4000-8000-000000000001",
+  "items": [
+    {
+      "kind": "message",
+      "id": "m1",
+      "body": "hello"
+    }
+  ],
+  "state": {
+    "emergency_stop": false,
+    "conversation": {
+      "id": "c1",
+      "device": "Main PC",
+      "since": "2026-12-21T09:00:00+00:00"
+    }
+  },
+  "removed": [],
+  "error": null
+}

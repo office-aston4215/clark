@@ -1,0 +1,101 @@
+[
+ {
+  "name": "device_list",
+  "description": "List the devices you may operate (connected, in use, locked, control ready), the stored recipes and the credentials you may use (names, parts, where they may be typed; never values).",
+  "schema": {
+   "type": "object",
+   "properties": {},
+   "required": []
+  },
+  "effect": false,
+  "approval": false,
+  "permission": null,
+  "direct": null
+ },
+ {
+  "name": "device_task",
+  "description": "Operate a device (its screen and apps) to reach a goal; returns the outcome (done, failed, taken_back, stopped, offline, locked, in_use, owner_in_use, idle, denied, model_failed, control_off, not_worn, busy: a call or an alarm is on the phone or watch, needs_input) and the result. Fails at once when the device is offline, locked, in use, or the emergency stop is on; wait with a device trigger if needed. A recipe replays stored steps first. Two-step sign-ins: Clark types authenticator codes, stored second passwords and codes sent by mail or message by itself; name the credential in the goal, never a code. When the result says the page waits for an approval in a phone app, start a device_task on the phone at once and give it the service, that Clark just started this sign-in and any number shown; then go back to the page. Approve nothing Clark did not start: tell the owner. A PIN keypad (number keys of the app's own and no text field) is Clark's to press too, one key per digit, scrambled or not. Ask the owner only when every method left needs them (a fingerprint, a passkey, a CAPTCHA).",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "device": {
+     "type": "string",
+     "description": "The device's id (or its exact name) from device_list."
+    },
+    "goal": {
+     "type": "string",
+     "description": "What to do on the device."
+    },
+    "recipe": {
+     "type": "string",
+     "description": "A recipe name from device_list to replay."
+    },
+    "args": {
+     "type": "string",
+     "description": "The recipe's parameters as a JSON object string."
+    }
+   },
+   "required": [
+    "device",
+    "goal"
+   ]
+  },
+  "effect": true,
+  "approval": false,
+  "permission": null,
+  "direct": null
+ },
+ {
+  "name": "device_look",
+  "description": "A quick read-only look at a device's screen, right now: no session, no border, nothing is touched. A vision model looks at a screenshot of the screen and its elements and answers your question (or describes the screen); returns the answer and the window list. Use it to see what is showing; use device_task to do something. Refused when the device is offline, in a device_task (busy) or the emergency stop is on. A locked phone is read like any screen; a locked PC cannot be read and the result says so.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "device": {
+     "type": "string",
+     "description": "The device's id (or its exact name) from device_list."
+    },
+    "question": {
+     "type": "string",
+     "description": "What to find out from the screen; default: describe it."
+    },
+    "monitor": {
+     "type": "string",
+     "description": "A monitor number or 'all' (Windows; default: the one with the focused window)."
+    }
+   },
+   "required": [
+    "device"
+   ]
+  },
+  "effect": false,
+  "approval": false,
+  "permission": null,
+  "direct": null
+ },
+ {
+  "name": "recipe_rm",
+  "description": "Forget a stored recipe of the device's platform.",
+  "schema": {
+   "type": "object",
+   "properties": {
+    "device": {
+     "type": "string",
+     "description": "The device's id (or its exact name) from device_list."
+    },
+    "name": {
+     "type": "string",
+     "description": "The recipe's name."
+    }
+   },
+   "required": [
+    "device",
+    "name"
+   ]
+  },
+  "effect": true,
+  "approval": false,
+  "permission": null,
+  "direct": null
+ }
+]

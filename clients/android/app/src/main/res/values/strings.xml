@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="connected">Clark connected</string>
+    <string name="connecting">Clark connecting</string>
+    <string name="outdated">Update this app</string>
+    <string name="core_outdated">Update Clark on the Main PC</string>
+    <string name="signed_out">Clark signed out. Sign in again</string>
+    <!-- The notifications' words (board A-35 NotificationsPhone); the counted titles are built in Notifications.kt. -->
+    <string name="stop_on">Emergency stop is on</string>
+    <string name="stop_clear_hint">Clearing it asks for your unlock.</string>
+    <string name="clear_stop">Resume Clark</string>
+    <string name="approve">Approve</string>
+    <string name="decline">Decline</string>
+    <string name="unreachable">Can\'t reach the Main PC</string>
+    <string name="unreachable_why">This phone is online, but Clark has not answered since then.</string>
+    <string name="core_down">Clark Core is not responding</string>
+    <!-- The quick settings tile (board A-34 EstopTilePhone). -->
+    <string name="tile_label">Clark stop</string>
+    <string name="tile_on">On · tap to clear</string>
+    <string name="tile_off">Off</string>
+    <string name="tile_stopping">Stopping…</string>
+    <string name="tile_clearing">Clearing…</string>
+    <string name="tile_unknown">Unknown · tap to stop</string>
+    <string name="tile_signed_out">Signed out</string>
+    <!-- Calls: toast.py's words. -->
+    <string name="call_name">Clark</string>
+    <string name="call_incoming">Clark is calling</string>
+    <string name="call_talk">On a call with Clark</string>
+    <string name="call_speaker">Speaker</string>
+    <string name="call_channel">Calls</string>
+    <string name="call_talk_channel">Call in progress</string>
+    <!-- Phone Use's accessibility service, as Accessibility settings show it. -->
+    <string name="control_label">Clark</string>
+    <string name="control_description">Clark reads the screen and controls the phone for tasks the owner gives it.</string>
+    <!-- Shown NOTICE_SECONDS before Clark acts on a phone in use (D-J; board A-36 PhoneUseNoticePhone). -->
+    <string name="control_notice">Clark will take control in %1$d s</string>
+    <string name="control_hint">Press the side key to take back control</string>
+    <!-- The sign-in screen's phone unlock (D-CP): set and tested, removed. A PIN is typed, a pattern drawn. -->
+    <string name="unlock_title">Unlock PIN or pattern</string>
+    <string name="unlock_hint">PIN</string>
+    <string name="unlock_draw">Pattern: draw it as on the lock screen</string>
+    <string name="unlock_save_pin">Save and test PIN</string>
+    <string name="unlock_save_pattern">Save and test pattern</string>
+    <string name="unlock_remove">Remove</string>
+    <string name="unlock_none">No PIN or pattern saved</string>
+    <string name="unlock_ready_pin">PIN saved</string>
+    <string name="unlock_ready_pattern">Pattern saved</string>
+    <string name="unlock_paused">Unlock is paused. Unlock the phone yourself once to turn it back on</string>
+    <string name="unlock_failed">Unlock is off after 3 failed tries. Save the PIN or pattern again</string>
+    <string name="unlock_bad_pin">A PIN is 4-16 digits</string>
+    <string name="unlock_bad_pattern">A pattern connects at least 4 dots</string>
+    <string name="unlock_saved">Saved, and read back correctly</string>
+    <string name="unlock_unreadable">The saved value cannot be read. Save it again</string>
+    <string name="unlock_remove_error">Could not remove it</string>
+    <string name="unlock_removed">Removed</string>
+    <string name="unlock_error">Could not save</string>
+</resources>

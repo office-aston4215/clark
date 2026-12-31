@@ -1,0 +1,6 @@
+{
+  "type": "provider_failed",
+  "kind": "stt",
+  "index": 0,
+  "why": "quota_exceeded"
+}

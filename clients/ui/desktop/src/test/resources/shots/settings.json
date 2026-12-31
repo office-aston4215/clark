@@ -1,0 +1,24 @@
+{
+  "settings": {
+    "tasks.stall_seconds": 120,
+    "tasks.report_after_restarts": 3,
+    "agents.loop_report_after": 20,
+    "backup.at": "04:00",
+    "backup.keep": 3,
+    "memory.bundle": {"days": 7, "facts": 40, "entities": 20, "episodes": 30, "contradictions": 10},
+    "memory.model": {"provider": "anthropic", "model": "claude-haiku-5-5"},
+    "mem.rate_per_minute": 60,
+    "notify.ladder_seconds": 300,
+    "notify.busy_calendars": [{"account": "me@gmail.com", "calendar": "work"}],
+    "notify.quiet_hours": {"from": "23:00", "to": "07:00"},
+    "home.setup_hidden": true,
+    "call.ring_seconds": 30.0,
+    "call.retry_seconds": 300.0,
+    "call.silence_seconds": 20.0,
+    "call.connect_seconds": 15.0,
+    "web.search_model": "gemini-3.8-flash",
+    "schedules.default_timezone": "Asia/Seoul",
+    "hooks.public_url": "https://clark.example.com/hooks"
+  },
+  "home": true
+}

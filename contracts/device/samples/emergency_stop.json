@@ -1,0 +1,6 @@
+{
+  "seq": 3,
+  "type": "emergency_stop",
+  "set": true,
+  "at": "2026-12-09T08:30:00.123456Z"
+}

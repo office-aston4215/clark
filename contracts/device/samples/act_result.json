@@ -1,0 +1,15 @@
+{
+  "type": "act_result",
+  "seq": 2,
+  "done": 1,
+  "stop": "mismatch",
+  "detail": "the button is now named Cancel",
+  "observation": {
+    "app": "notepad.exe",
+    "host": null,
+    "nodes": [],
+    "screenshot": false,
+    "width": 1920,
+    "height": 1080
+  }
+}

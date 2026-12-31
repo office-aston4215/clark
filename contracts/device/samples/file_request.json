@@ -1,0 +1,11 @@
+{
+  "type": "file_request",
+  "request": "00000000-0000-4000-8000-000000000001",
+  "op": "read",
+  "args": {
+    "path": "/storage/emulated/0/Documents/notes.txt"
+  },
+  "roots": [
+    "/storage/emulated/0/Documents"
+  ]
+}

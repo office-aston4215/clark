@@ -1,0 +1,158 @@
+{
+ "agents": [
+  {
+   "slug": "clark",
+   "name": "Clark",
+   "core": true,
+   "enabled": true,
+   "model": "anthropic/claude-opus-5-5",
+   "group": "Core",
+   "problems": [],
+   "description": "Coordinator",
+   "state": "running",
+   "activity": "Routing your requests to 6 agents",
+   "today": 38,
+   "last": "2026-12-20T23:59:00+09:00",
+   "routes_to": [
+    "mail",
+    "research",
+    "devices",
+    "files",
+    "voice"
+   ]
+  },
+  {
+   "slug": "memory",
+   "name": "Memory",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-haiku-5-5",
+   "group": "Core",
+   "problems": [],
+   "description": "Recall and ingest",
+   "state": "idle",
+   "activity": "2,384 memories · 3 to review",
+   "today": 12,
+   "last": "2026-12-20T04:10:00+09:00",
+   "routes_to": []
+  },
+  {
+   "slug": "voice",
+   "name": "Voice",
+   "core": false,
+   "enabled": true,
+   "model": "local/kokoro",
+   "group": "Core",
+   "problems": [],
+   "description": "Spoken reports",
+   "state": "running",
+   "activity": "Gate open · free until 15:00",
+   "today": 6,
+   "last": "2026-12-20T14:05:00+09:00",
+   "routes_to": []
+  },
+  {
+   "slug": "devices",
+   "name": "Devices",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-haiku-5-5",
+   "group": "Core",
+   "problems": [],
+   "description": "PC, phone, laptop",
+   "state": "waiting",
+   "activity": "ThinkPad offline · sync when it returns",
+   "today": 4,
+   "last": "2026-12-20T12:05:00+09:00",
+   "routes_to": [
+    "voice"
+   ]
+  },
+  {
+   "slug": "mail",
+   "name": "Mail",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-sonnet-5-5",
+   "group": "Work",
+   "problems": [],
+   "description": "Gmail drafts and replies",
+   "state": "needs_you",
+   "activity": "gmail_send: {\"account\": \"me@gmail.com\", \"to\": \"minsu.kim@acme.com\", \"subject\": \"Re: 계약서 검토\", \"body\": \"안녕하세요, 민수 님.\\n검토 후 오늘 6시 전에 회신드리겠습니다.\"}",
+   "today": 9,
+   "last": "2026-12-20T14:04:00+09:00",
+   "routes_to": [
+    "clark",
+    "memory"
+   ]
+  },
+  {
+   "slug": "research",
+   "name": "Research",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-sonnet-5-5",
+   "group": "Work",
+   "problems": [],
+   "description": "Web and documents",
+   "state": "running",
+   "activity": "Comparing three CRM vendors for Q1",
+   "today": 3,
+   "last": "2026-12-20T23:59:30+09:00",
+   "routes_to": [
+    "clark",
+    "files"
+   ]
+  },
+  {
+   "slug": "files",
+   "name": "Files",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-haiku-5-5",
+   "group": "Work",
+   "problems": [],
+   "description": "Local folders",
+   "state": "idle",
+   "activity": "Sorted Downloads into 4 folders",
+   "today": 2,
+   "last": "2026-12-20T11:20:00+09:00",
+   "routes_to": [
+    "research"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "Core",
+   "duty": "Run Clark itself",
+   "manager": "clark",
+   "members": [
+    "clark",
+    "memory",
+    "voice",
+    "devices"
+   ]
+  },
+  {
+   "name": "Work",
+   "duty": "Mail, research and files",
+   "manager": null,
+   "members": [
+    "mail",
+    "research",
+    "files"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "from": "mail",
+   "to": "research"
+  },
+  {
+   "from": "mail",
+   "to": "files"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "now": "2026-12-16T09:00:00Z",
+  "cases": [
+    {"name": "a ringing call before its ring_until rings",
+     "call": {"id": "00000000-0000-4000-8000-0000000000c1", "state": "ringing", "ring_until": "2026-12-16T09:00:30+00:00", "device_id": null},
+     "rings": true},
+    {"name": "a ringing call at its ring_until does not",
+     "call": {"id": "00000000-0000-4000-8000-0000000000c1", "state": "ringing", "ring_until": "2026-12-16T09:00:00Z", "device_id": null},
+     "rings": false},
+    {"name": "a ringing call past its ring_until does not",
+     "call": {"id": "00000000-0000-4000-8000-0000000000c1", "state": "ringing", "ring_until": "2026-12-16T08:59:59Z", "device_id": null},
+     "rings": false},
+    {"name": "an answered call waiting for its talk does not",
+     "call": {"id": "00000000-0000-4000-8000-0000000000c1", "state": "waiting", "ring_until": "2026-12-16T09:00:30Z", "device_id": "00000000-0000-4000-8000-0000000000d1"},
+     "rings": false},
+    {"name": "a connected call does not",
+     "call": {"id": "00000000-0000-4000-8000-0000000000c1", "state": "connected", "ring_until": "2026-12-16T09:00:30Z", "device_id": "00000000-0000-4000-8000-0000000000d1"},
+     "rings": false},
+    {"name": "no call does not",
+     "call": null,
+     "rings": false}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "state",
+  "screen_on": true,
+  "locked": null,
+  "earphones": false,
+  "at_home": null,
+  "control": null,
+  "unlock": null,
+  "foreground_app": "com.example.app",
+  "last_input_at": "2026-12-09T08:30:00.123456Z",
+  "network": "wifi",
+  "battery": 80,
+  "place": "Home",
+  "worn": null
+}

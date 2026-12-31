@@ -1,0 +1,42 @@
+[project]
+name = "clark-windows"
+dynamic = ["version"]
+description = "Clark's Windows client: the device app and the screen stack"
+requires-python = ">=3.12"
+license = "PolyForm-Noncommercial-1.0.0"
+dependencies = [
+    "azure-cognitiveservices-speech==1.53.1",
+    "clark-shared",
+    "comtypes==1.5.0",
+    "onnxruntime==1.32.0",  # Silero VAD on the CPU; pinned
+    "pillow>=13.0.0",
+    "pywin32>=312",  # overlay.py: who owns overlay.json
+    "sounddevice==0.5.6",
+    "websockets>=15.0.1",
+    "windows-toasts==1.4.0",
+    "winrt-windows-globalization==4!10.0.28000.2957",
+    "winrt-windows-media-core==4!10.0.28000.2957",
+    "winrt-windows-media-speechrecognition==4!10.0.28000.2957",
+    "winrt-windows-media-speechsynthesis==4!10.0.28000.2957",
+]
+
+[tool.uv.sources]
+clark-shared = { workspace = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "../../shared/src/clark/common/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/clark"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "screen: needs the owner's desktop; run only by scripts\\pc-control-check.cmd, which sets CLARK_SCREEN_TESTS=1; skipped otherwise",
+]
+testpaths = ["tests"]

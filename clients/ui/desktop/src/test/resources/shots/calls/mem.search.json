@@ -1,0 +1,7 @@
+{"results": [
+  {"id": "m2", "content": "계약서 검토 회신은 오늘 18시 전", "status": "contested", "rerank_score": 0.91, "writer": "agent:mail", "created_at": "2026-12-20T14:04:00+09:00", "about": ["Contract review", "Minsu Kim"], "entities": ["e-contract", "e-minsu"]},
+  {"id": "m9", "content": "계약서 검토 회신은 금요일까지", "status": "contested", "rerank_score": 0.88, "writer": "owner", "created_at": "2026-12-15T10:00:00+09:00", "about": ["Contract review"], "entities": ["e-contract"]},
+  {"id": "m5", "content": "민수 님은 Acme 법무팀 소속", "status": "active", "rerank_score": 0.71, "writer": "agent:mail", "created_at": "2026-12-03T10:00:00+09:00", "about": ["Minsu Kim"], "entities": ["e-minsu"]},
+  {"id": "m13", "content": "2차 수정본은 12월 18일 수신", "status": "active", "rerank_score": 0.66, "document_id": "d1", "writer": "owner", "created_at": "2026-12-18T10:00:00+09:00", "about": [], "entities": []},
+  {"id": "m7", "content": "회신은 메일이 우선, 전화는 급할 때만", "status": "active", "rerank_score": 0.52, "writer": "owner", "created_at": "2026-11-20T10:00:00+09:00", "about": ["Minsu Kim"], "entities": ["e-minsu"]}
+ ]}

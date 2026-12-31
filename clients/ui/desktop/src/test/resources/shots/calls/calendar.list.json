@@ -1,0 +1,10 @@
+{
+  "calendars": [
+    {"account": "me@gmail.com", "calendar": "work", "name": "Work", "on": true},
+    {"account": "me@gmail.com", "calendar": "me", "name": "Personal", "on": false},
+    {"account": "me@gmail.com", "calendar": "holidays", "name": "Holidays", "on": false}
+  ],
+  "failed": [
+
+  ]
+}

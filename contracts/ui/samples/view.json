@@ -1,0 +1,14 @@
+{
+  "type": "view",
+  "request": "00000000-0000-4000-8000-000000000001",
+  "data": {
+    "emergency_stop": false,
+    "processes": [
+      {
+        "name": "system",
+        "at": null
+      }
+    ]
+  },
+  "error": null
+}

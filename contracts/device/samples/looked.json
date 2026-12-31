@@ -1,0 +1,32 @@
+{
+  "app": "notepad.exe",
+  "host": null,
+  "nodes": [
+    {
+      "i": 0,
+      "parent": null,
+      "role": "window",
+      "name": "Untitled",
+      "value": null,
+      "states": [
+        "focused"
+      ],
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "rid": null,
+      "actions": [],
+      "monitor": 0
+    }
+  ],
+  "screenshot": true,
+  "width": 1920,
+  "height": 1080,
+  "type": "looked",
+  "seq": 3,
+  "outcome": "ok",
+  "note": null
+}

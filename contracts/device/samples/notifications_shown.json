@@ -1,0 +1,7 @@
+{
+  "seq": 6,
+  "type": "notifications_shown",
+  "keys": [
+    "0|com.example.app|1|null|10001"
+  ]
+}

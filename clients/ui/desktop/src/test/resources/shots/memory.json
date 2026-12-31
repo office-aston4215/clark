@@ -1,0 +1,19 @@
+{
+ "review": [
+  {"id": "p1", "kind": "conflict", "reason": "Two deadlines for the same reply", "about": "Contract review", "created_at": "2026-12-20T14:05:00+09:00", "a": {"id": "m2", "content": "계약서 검토 회신은 오늘 18시 전", "status": "contested", "epistemic_status": "external_info", "writer": "agent:mail", "created_at": "2026-12-20T14:04:00+09:00", "entities": ["e-contract"]}, "b": {"id": "m9", "content": "계약서 검토 회신은 금요일까지", "status": "contested", "epistemic_status": "owner_statement", "writer": "owner", "created_at": "2026-12-15T10:00:00+09:00", "entities": ["e-contract"]}},
+  {"id": "p2", "kind": "duplicate", "reason": "Same fact", "about": "Jiwoo Park", "created_at": "2026-12-02T10:00:00+09:00", "a": {"id": "m10", "content": "지우 님은 인보이스 담당", "status": "active", "epistemic_status": "owner_statement", "writer": "agent:voice", "created_at": "2026-11-28T10:00:00+09:00", "entities": ["e-jiwoo"]}, "b": {"id": "m11", "content": "박지우 님이 인보이스 처리", "status": "active", "epistemic_status": "external_info", "writer": "agent:mail", "created_at": "2026-12-02T10:00:00+09:00", "entities": ["e-jiwoo"]}},
+  {"id": "p3", "kind": "stale", "reason": "not seen for 38 days", "about": "Minsu Kim", "created_at": "2026-12-20T00:00:00+09:00", "a": {"id": "m12", "content": "판교 사무실 3층에서 근무", "status": "active", "epistemic_status": "external_info", "writer": "agent:calendar", "created_at": "2026-11-12T10:00:00+09:00", "entities": ["e-minsu"]}, "b": null}],
+ "review_problem": null,
+ "problems": [
+  {"id": "d1", "title": "contract_v2.pdf", "tries": 2, "problem": "Ingest · text extraction failed: password protected", "retry_at": "2026-12-20T15:10:00+09:00"},
+  {"id": "m20", "title": "Voice turn 14:02", "tries": 1, "problem": "Memory extraction timed out (Qwen3 8B busy)", "retry_at": "2026-12-20T14:40:00+09:00"}],
+ "sources": [
+  {"id": "s1", "kind": "local", "location": "D:\\Documents\\Contracts", "account": null, "enabled": true, "problem": null, "read": 212, "unreadable": [{"key": "a.hwp", "problem": "Legacy .hwp"}, {"key": "b.hwp", "problem": "Legacy .hwp"}]},
+  {"id": "s2", "kind": "drive", "location": "1aBcD", "name": "Notes", "account": "me@gmail.com", "enabled": true, "problem": null, "read": 981, "unreadable": [], "checked_at": "2026-12-20T14:02:00+09:00"},
+  {"id": "s3", "kind": "local", "location": "D:\\Mail\\attachments", "account": null, "enabled": true, "problem": null, "read": 47, "unreadable": []}],
+ "clients": [
+  {"client_id": "c1", "client_name": "Claude Code", "rights": ["read", "write"], "created_at": "2026-12-01T10:00:00+09:00", "last_used": "2026-12-20T13:12:00+09:00"},
+  {"client_id": "c2", "client_name": "Claude Desktop", "rights": ["read", "write", "delete"], "created_at": "2026-12-01T10:00:00+09:00", "last_used": "2026-12-18T10:00:00+09:00"},
+  {"client_id": "c3", "client_name": "Cursor", "rights": ["read"], "created_at": "2026-12-01T10:00:00+09:00", "last_used": null}],
+ "waiting": 3
+}

@@ -1,0 +1,34 @@
+{
+ "path": null,
+ "parent": null,
+ "folders": [
+  {
+   "name": "Desktop",
+   "path": "C:\\Users\\me\\Desktop"
+  },
+  {
+   "name": "Documents",
+   "path": "C:\\Users\\me\\OneDrive\\Documents"
+  },
+  {
+   "name": "Downloads",
+   "path": "C:\\Users\\me\\Downloads"
+  },
+  {
+   "name": "Pictures",
+   "path": "C:\\Users\\me\\Pictures"
+  },
+  {
+   "name": "Home folder",
+   "path": "C:\\Users\\me"
+  },
+  {
+   "name": "C:",
+   "path": "C:\\"
+  },
+  {
+   "name": "D:",
+   "path": "D:\\"
+  }
+ ]
+}

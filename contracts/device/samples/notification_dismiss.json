@@ -1,0 +1,5 @@
+{
+  "type": "notification_dismiss",
+  "request": "00000000-0000-4000-8000-000000000001",
+  "key": "0|com.example.app|1|null|10001"
+}

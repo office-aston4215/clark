@@ -1,0 +1,9 @@
+{
+  "backups": [
+    {"name": "clark-2026-12-20-0400.dump.enc", "bytes": 412000000, "created_at": "2026-12-20T04:00:00+09:00", "migration": "010000", "mode": "local"},
+    {"name": "clark-2026-12-19-0400.dump.enc", "bytes": 409000000, "created_at": "2026-12-19T04:00:00+09:00", "migration": "010000", "mode": "local", "failed_check": "The backup file is damaged, cut short, or the key is not its key."},
+    {"name": "clark-2026-12-18-0400.dump.enc", "bytes": 405000000, "created_at": "2026-12-18T04:00:00+09:00", "migration": "010000", "mode": "local"}
+  ],
+  "last_restore": {"at": "2026-12-19T10:12:00+09:00", "name": "clark-2026-12-18-0400.dump.enc", "result": "failed", "error": "psql exited with code 3 while restoring (nothing was changed)"},
+  "mode": "local", "has_key": true, "key_exported": false
+}

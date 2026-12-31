@@ -1,0 +1,14 @@
+# Deploy with scripts\deploy-worker.cmd (D-CG). Replaces the Clark Prototype's Worker of the same name.
+# The aston4215.com DNS records must be proxied (orange cloud).
+name = "clark"
+main = "worker.js"
+compatibility_date = "2026-12-09"
+workers_dev = false
+
+routes = [
+  { pattern = "aston4215.com/projects/clark/clark-mem*", zone_name = "aston4215.com" },
+  { pattern = "aston4215.com/.well-known/oauth-protected-resource/projects/clark/clark-mem", zone_name = "aston4215.com" },
+]
+
+[vars]
+ORIGIN = "https://clark.aston4215.com"

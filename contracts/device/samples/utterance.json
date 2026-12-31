@@ -1,0 +1,9 @@
+{
+  "type": "utterance",
+  "conversation_id": "00000000-0000-4000-8000-000000000001",
+  "text": "turn on the light",
+  "provider": "azure",
+  "marks": {
+    "final": 310
+  }
+}

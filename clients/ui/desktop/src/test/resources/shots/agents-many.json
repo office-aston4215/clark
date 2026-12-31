@@ -1,0 +1,213 @@
+{
+ "agents": [
+  {
+   "slug": "clark",
+   "name": "Clark",
+   "core": true,
+   "enabled": true,
+   "model": "anthropic/claude-opus-5-5",
+   "group": "Core",
+   "problems": [],
+   "description": "Coordinator",
+   "state": "running",
+   "activity": "Routing your requests to 9 agents",
+   "today": 38,
+   "last": "2026-12-20T23:59:00+09:00",
+   "routes_to": [
+    "mail",
+    "research",
+    "devices",
+    "files",
+    "voice"
+   ]
+  },
+  {
+   "slug": "memory",
+   "name": "Memory",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-haiku-5-5",
+   "group": "Core",
+   "problems": [],
+   "description": "Recall and ingest",
+   "state": "idle",
+   "activity": "2,384 memories · 3 to review",
+   "today": 12,
+   "last": "2026-12-20T04:10:00+09:00",
+   "routes_to": []
+  },
+  {
+   "slug": "voice",
+   "name": "Voice",
+   "core": false,
+   "enabled": true,
+   "model": "local/kokoro",
+   "group": "Core",
+   "problems": [],
+   "description": "Spoken reports",
+   "state": "running",
+   "activity": "Gate open · free until 15:00",
+   "today": 6,
+   "last": "2026-12-20T14:05:00+09:00",
+   "routes_to": []
+  },
+  {
+   "slug": "devices",
+   "name": "Devices",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-haiku-5-5",
+   "group": "Core",
+   "problems": [],
+   "description": "PC, phone, laptop",
+   "state": "waiting",
+   "activity": "ThinkPad offline · sync when it returns",
+   "today": 4,
+   "last": "2026-12-20T12:05:00+09:00",
+   "routes_to": [
+    "voice"
+   ]
+  },
+  {
+   "slug": "mail",
+   "name": "Mail",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-sonnet-5-5",
+   "group": "Work",
+   "problems": [],
+   "description": "Gmail drafts and replies",
+   "state": "needs_you",
+   "activity": "Reply to Minsu Kim waits for your approval",
+   "today": 9,
+   "last": "2026-12-20T14:04:00+09:00",
+   "routes_to": [
+    "clark",
+    "memory"
+   ]
+  },
+  {
+   "slug": "research",
+   "name": "Research",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-sonnet-5-5",
+   "group": "Work",
+   "problems": [],
+   "description": "Web and documents",
+   "state": "running",
+   "activity": "Comparing three CRM vendors for Q1",
+   "today": 3,
+   "last": "2026-12-20T23:59:30+09:00",
+   "routes_to": [
+    "clark",
+    "files"
+   ]
+  },
+  {
+   "slug": "files",
+   "name": "Files",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-haiku-5-5",
+   "group": "Work",
+   "problems": [],
+   "description": "Local folders",
+   "state": "idle",
+   "activity": "Sorted Downloads into 4 folders",
+   "today": 2,
+   "last": "2026-12-20T11:20:00+09:00",
+   "routes_to": [
+    "research"
+   ]
+  },
+  {
+   "slug": "calendar",
+   "name": "Calendar",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-sonnet-5-5",
+   "group": "Home",
+   "problems": [],
+   "description": "Events and reminders",
+   "state": "running",
+   "activity": "Moving Friday's dentist visit",
+   "today": 5,
+   "last": "2026-12-20T23:50:00+09:00",
+   "routes_to": []
+  },
+  {
+   "slug": "finance",
+   "name": "Finance",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-haiku-5-5",
+   "group": "Home",
+   "problems": [],
+   "description": "Receipts and budgets",
+   "state": "idle",
+   "activity": "Filed 3 receipts",
+   "today": 1,
+   "last": "2026-12-20T09:30:00+09:00",
+   "routes_to": []
+  },
+  {
+   "slug": "shopping",
+   "name": "Shopping",
+   "core": false,
+   "enabled": true,
+   "model": "anthropic/claude-haiku-5-5",
+   "group": "Home",
+   "problems": [],
+   "description": "Lists and orders",
+   "state": "waiting",
+   "activity": "Waiting for the delivery window",
+   "today": 0,
+   "last": "2026-12-19T18:00:00+09:00",
+   "routes_to": []
+  }
+ ],
+ "groups": [
+  {
+   "name": "Core",
+   "duty": "Run Clark itself",
+   "manager": "clark",
+   "members": [
+    "clark",
+    "memory",
+    "voice",
+    "devices"
+   ]
+  },
+  {
+   "name": "Work",
+   "duty": "Mail, research and files",
+   "manager": null,
+   "members": [
+    "mail",
+    "research",
+    "files"
+   ]
+  },
+  {
+   "name": "Home",
+   "duty": "Calendar, money and shopping",
+   "manager": null,
+   "members": [
+    "calendar",
+    "finance",
+    "shopping"
+   ]
+  }
+ ],
+ "routes": [
+  {
+   "from": "mail",
+   "to": "research"
+  },
+  {
+   "from": "mail",
+   "to": "files"
+  }
+ ]
+}

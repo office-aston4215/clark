@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+    <uses-feature android:name="android.hardware.type.watch" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" /> <!-- the seconds of a measurement -->
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" /> <!-- Wi-Fi for a talk -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" /> <!-- the ring and the alarm open themselves -->
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+    <uses-permission android:name="android.permission.health.READ_HEART_RATE" />
+    <uses-permission android:name="android.permission.health.READ_HEALTH_DATA_IN_BACKGROUND" />
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" tools:node="remove" />
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" tools:node="remove" tools:ignore="ProtectedPermissions" />
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" tools:node="remove" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" tools:node="remove" />
+
+    <application>
+        <uses-library android:name="com.google.android.wearable" android:required="true" />
+        <meta-data android:name="com.google.android.wearable.standalone" android:value="true" />
+        <!-- The phone's Clark notifications are not copied here: the watch app posts its own. -->
+        <meta-data android:name="com.google.android.wearable.notificationBridgeMode" android:value="NO_BRIDGING" />
+
+        <activity android:name=".TalkActivity" android:exported="true" android:launchMode="singleTask"
+            android:taskAffinity="" android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- A low-memory watch takes an assistant only with an activity for this. -->
+            <intent-filter>
+                <action android:name="android.intent.action.ASSIST" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity-alias android:name=".HealthRationale" android:exported="true" android:targetActivity=".TalkActivity"
+            android:permission="android.permission.START_VIEW_PERMISSION_USAGE">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE" />
+                <category android:name="android.intent.category.HEALTH_PERMISSIONS" />
+            </intent-filter>
+        </activity-alias>
+
+        <!-- "Add watch" on the phone hands over the watch's own session. -->
+        <service android:name=".SessionReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.gms.wearable.REQUEST_RECEIVED" />
+                <data android:scheme="wear" android:host="*" android:path="/clark/session" />
+            </intent-filter>
+        </service>
+
+        <!-- Heart rate, steps, asleep or awake; only Health Services can bind it. -->
+        <service android:name=".LiveHealth" android:exported="true"
+            android:permission="com.google.android.wearable.healthservices.permission.PASSIVE_DATA_BINDING" />
+
+        <activity android:name=".ui.UiActivity" tools:node="remove" />
+        <activity android:name=".SignInActivity" tools:node="remove" />
+        <activity android:name=".control.UnlockActivity" tools:node="remove" />
+        <service android:name=".StopTileService" tools:node="remove" />
+    </application>
+</manifest>

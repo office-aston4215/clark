@@ -1,0 +1,6 @@
+root = true
+
+# Read by ktfmt (D-GX) and Android Studio.
+[*.{kt,kts}]
+max_line_length = 120
+indent_size = 4

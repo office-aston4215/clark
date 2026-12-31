@@ -1,0 +1,21 @@
+{
+  "about": "Tokens messages in order, then the token each position holds: `usable` counts one not yet expired, `fresh` one with TOKEN_MARGIN_SECONDS left. A token is its name (600 s left) or [name, seconds left].",
+  "cases": [
+    {"name": "a full round replaces every position",
+     "messages": [{"stt": ["a", "b"], "tts": ["c"]}, {"stt": ["d"], "tts": []}],
+     "usable": {"stt": ["d", null], "tts": [null]}},
+    {"name": "an answer changes only the positions it names",
+     "messages": [{"stt": ["a", "b"], "tts": ["c"]}, {"stt": [null, "e"], "tts": [], "answers": {"stt": [1], "tts": []}}],
+     "usable": {"stt": ["a", "e"], "tts": ["c"]}},
+    {"name": "an answer with no token for its position clears it",
+     "messages": [{"stt": ["a"], "tts": ["c"]}, {"stt": [], "tts": [], "answers": {"stt": [0], "tts": []}}],
+     "usable": {"stt": [null], "tts": ["c"]}},
+    {"name": "an answer before the first full round fills the positions below it with none",
+     "messages": [{"stt": [null, null, "x"], "tts": [], "answers": {"stt": [2], "tts": []}}],
+     "usable": {"stt": [null, null, "x"], "tts": []}},
+    {"name": "a token inside the margin is usable but not fresh; an expired one is neither",
+     "messages": [{"stt": [["near", 30], ["gone", -1], "far"], "tts": []}],
+     "usable": {"stt": ["near", null, "far"], "tts": []},
+     "fresh": {"stt": [null, null, "far"], "tts": []}}
+  ]
+}

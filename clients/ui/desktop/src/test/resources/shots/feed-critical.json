@@ -1,0 +1,9 @@
+{"items": [
+  {"kind": "message", "id": "k1", "at": "2026-12-20T04:12:00Z", "from": "core", "label": "critical", "body": "현관문이 10분째 열려 있습니다.\n\n집에 등록된 기기가 하나도 없습니다.", "read": true},
+  {"kind": "talk", "id": "talk:t1", "at": "2026-12-20T04:20:00Z", "ended_at": "2026-12-20T04:23:00Z", "device": "Galaxy S26 Ultra", "turns": 4},
+  {"kind": "message", "id": "k2", "at": "2026-12-20T05:02:00Z", "from": "owner", "label": "conversation", "body": "오늘 오후 일정이랑 급한 메일 정리해줘."},
+  {"kind": "message", "id": "k3", "at": "2026-12-20T05:03:00Z", "from": "core", "label": "conversation", "body": "오후에는 15시 디자인 리뷰 하나뿐입니다. 급한 메일은 김민수 님의 계약서 검토 요청 1건이고, 마감은 오늘 18시입니다.", "read": true},
+  {"kind": "message", "id": "k4", "at": "2026-12-20T05:05:00Z", "from": "core", "label": "critical", "body": "me@gmail.com에 새 기기로 로그인하려는 시도가 있습니다.\n\nGoogle 보안 알림이 14:05에 왔습니다. 본인이 아니면 바로 비밀번호를 바꿔야 합니다.", "read": false}
+], "state": {"core": {"state": "up", "working": false, "answering": false}, 
+  "emergency_stop": false, "reports": 0, "approvals": [], "call": null, "conversation": null, "devices": []
+}}

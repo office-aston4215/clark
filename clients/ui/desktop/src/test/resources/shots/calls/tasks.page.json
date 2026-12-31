@@ -1,0 +1,38 @@
+{
+ "today": "2026-12-20",
+ "yesterday": "2026-12-19",
+ "done_today": 8,
+ "done_yesterday": 11,
+ "tasks": [
+  {
+   "id": "c1",
+   "title": "Sort today’s newsletters",
+   "state": "done",
+   "day": "2026-12-20",
+   "parent": null,
+   "created_at": "2026-12-20T12:08:00+09:00",
+   "closed_at": "2026-12-20T12:08:00+09:00",
+   "line": "31 labelled, none reported"
+  },
+  {
+   "id": "c2",
+   "title": "Answer Jiwoo Park about the invoice",
+   "state": "done",
+   "day": "2026-12-20",
+   "parent": null,
+   "created_at": "2026-12-20T10:13:00+09:00",
+   "closed_at": "2026-12-20T10:13:00+09:00",
+   "line": "Reply sent after your approval"
+  },
+  {
+   "id": "c3",
+   "title": "Reply to the recruiter",
+   "state": "failed",
+   "day": "2026-12-19",
+   "parent": null,
+   "created_at": "2026-12-19T09:31:00+09:00",
+   "closed_at": "2026-12-19T09:31:00+09:00",
+   "line": "You declined it"
+  }
+ ]
+}

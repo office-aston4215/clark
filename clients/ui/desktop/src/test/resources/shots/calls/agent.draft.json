@@ -1,0 +1,21 @@
+{
+ "name": "News",
+ "slug": "news",
+ "instructions": "매주 경쟁사 소식을 웹에서 모아 한 장으로 정리하고, 끝나면 나에게 알려준다.",
+ "description": "Weekly competitor news",
+ "triggers": [
+  {
+   "kind": "schedule",
+   "spec": {
+    "cron": "0 9 * * 1",
+    "timezone": "Asia/Seoul"
+   },
+   "text": "Every Monday at 09:00"
+  }
+ ],
+ "web": true,
+ "approvals": [
+  "gmail_send"
+ ],
+ "group": "Work"
+}

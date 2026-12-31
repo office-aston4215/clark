@@ -1,0 +1,48 @@
+{
+  "type": "notify",
+  "state": {
+    "version": 7,
+    "reports": {
+      "count": 2,
+      "high": 1,
+      "through": "2026-12-09T08:30:00.123456Z"
+    },
+    "critical": [
+      {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "body": "The front door is open",
+        "created_at": "2026-12-09T08:30:00.123456Z"
+      }
+    ],
+    "stop": false,
+    "approvals": [
+      {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "agent": "mail",
+        "summary": "Send the weekly note",
+        "created_at": "2026-12-09T08:30:00.123456Z"
+      }
+    ],
+    "core_down": false,
+    "home": {
+      "lat": 37.5,
+      "lon": 127.0,
+      "radius_m": 150.0
+    },
+    "places": [
+      {
+        "name": "Home",
+        "lat": 37.5,
+        "lon": 127.0,
+        "radius_m": 150.0,
+        "speak": true
+      }
+    ],
+    "call": {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "state": "ringing",
+      "ring_until": "2026-12-09T08:30:00.123456Z",
+      "device_id": null
+    }
+  }
+}

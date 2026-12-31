@@ -1,0 +1,11 @@
+{"sessions": [
+    {"id": "s1", "started_at": "2026-12-20T05:01:00Z", "ended_at": null, "goal": "Export the Q1 vendor sheet", "task": "t1", "device": "d1", "agent": "Research", "outcome": null},
+    {"id": "s2", "started_at": "2026-12-20T03:31:00Z", "ended_at": "2026-12-20T03:34:00Z", "goal": "Book a table for four on Friday", "task": null, "device": "d2", "agent": "Clark", "outcome": "done"},
+    {"id": "s3", "started_at": "2026-12-20T02:20:00Z", "ended_at": "2026-12-20T02:21:00Z", "goal": "Open the Acme Corp thread", "task": null, "device": "d2", "agent": "Mail", "outcome": "done"},
+    {"id": "s4", "started_at": "2026-12-20T00:42:00Z", "ended_at": "2026-12-20T00:56:00Z", "goal": "Rename 32 scanned receipts", "task": null, "device": "d1", "agent": "Files", "outcome": "done"},
+    {"id": "s5", "started_at": "2026-12-20T00:12:00Z", "ended_at": "2026-12-20T00:20:00Z", "goal": "Look up the VPN log", "task": null, "device": "d3", "agent": "Research", "outcome": "taken_back"},
+    {"id": "s6", "started_at": "2026-12-19T23:25:00Z", "ended_at": "2026-12-19T23:27:00Z", "goal": "Save the bank statement as PDF", "task": null, "device": "d1", "agent": "Clark", "outcome": "done"},
+    {"id": "s7", "started_at": "2026-12-19T07:30:00Z", "ended_at": "2026-12-19T07:44:00Z", "goal": "Export the February sheet", "task": null, "device": "d1", "agent": "Research", "outcome": "done"},
+    {"id": "s8", "started_at": "2026-12-19T03:40:00Z", "ended_at": "2026-12-19T03:42:00Z", "goal": "Track the parcel from Coupang", "task": null, "device": "d2", "agent": "Clark", "outcome": "failed"},
+    {"id": "s9", "started_at": "2026-12-18T01:40:00Z", "ended_at": "2026-12-18T01:55:00Z", "goal": "Collect the travel receipts", "task": null, "device": "d3", "agent": "Files", "outcome": "done"}],
+ "total": 41, "week": 9}

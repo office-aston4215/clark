@@ -1,0 +1,22 @@
+[
+  {"host": null, "app": "bank.exe", "apps": ["bank.exe"], "sites": [], "expect": "ok"},
+  {"host": null, "app": "chrome.exe", "apps": ["chrome.exe"], "sites": ["a.com"], "expect": "site_unknown"},
+  {"host": null, "app": "chrome.exe", "apps": [], "sites": ["a.com"], "expect": "site_unknown"},
+  {"host": null, "app": "com.android.chrome", "apps": [], "sites": ["a.com"], "expect": "site_unknown"},
+  {"host": null, "app": "com.sec.android.app.sbrowser", "apps": [], "sites": ["a.com"], "expect": "site_unknown"},
+  {"host": null, "app": "msedge.exe", "apps": [], "sites": ["a.com"], "expect": "site_unknown"},
+  {"host": "a.com", "app": "chrome.exe", "apps": [], "sites": ["a.com"], "expect": "ok"},
+  {"host": "login.a.com", "app": "msedge.exe", "apps": [], "sites": ["a.com"], "expect": "ok"},
+  {"host": "evila.com", "app": "chrome.exe", "apps": [], "sites": ["a.com"], "expect": "wrong_site"},
+  {"host": "a.com.evil.org", "app": "chrome.exe", "apps": [], "sites": ["a.com"], "expect": "wrong_site"},
+  {"host": "b.com", "app": "com.android.chrome", "apps": [], "sites": ["a.com"], "expect": "wrong_site"},
+  {"host": "evil.com", "app": "chrome.exe", "apps": ["chrome.exe"], "sites": ["a.com"], "expect": "wrong_site"},
+  {"host": "a.com", "app": "chrome.exe", "apps": ["chrome.exe"], "sites": ["a.com"], "expect": "ok"},
+  {"host": null, "app": "firefox.exe", "apps": ["firefox.exe"], "sites": ["a.com"], "expect": "site_unknown"},
+  {"host": "b.com", "app": "org.mozilla.firefox", "apps": ["org.mozilla.firefox"], "sites": ["a.com"], "expect": "wrong_site"},
+  {"host": "a.com", "app": "com.brave.browser", "apps": [], "sites": ["a.com"], "expect": "ok"},
+  {"host": "a.com", "app": "org.mozilla.firefox", "apps": [], "sites": ["a.com"], "expect": "ok"},
+  {"host": "login.a.com", "app": "com.microsoft.emmx", "apps": [], "sites": ["a.com"], "expect": "ok"},
+  {"host": "evil.com", "app": "com.brave.browser", "apps": ["com.brave.browser"], "sites": ["a.com"], "expect": "wrong_site"},
+  {"host": null, "app": "notepad.exe", "apps": ["bank.exe"], "sites": ["a.com"], "expect": "wrong_site"}
+]
